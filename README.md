@@ -92,6 +92,8 @@ will fail the build.
 
 ## Use it from JavaScript or TypeScript
 
+`npm install @constructelligence/construction-data`
+
 [`@constructelligence/construction-data`](npm) is the same data as typed JSON with a few helpers (`findCostCodes`, `wasteFactor`, `convertUnits`, `defineTerm`). It is built from these CSV files, and CI fails if the two disagree.
 
 ## Licence
