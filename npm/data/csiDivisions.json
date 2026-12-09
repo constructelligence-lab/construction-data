@@ -1,0 +1,172 @@
+[
+ {
+  "division": "01",
+  "title": "General Requirements",
+  "group": "General"
+ },
+ {
+  "division": "02",
+  "title": "Existing Conditions",
+  "group": "General"
+ },
+ {
+  "division": "03",
+  "title": "Concrete",
+  "group": "Structural"
+ },
+ {
+  "division": "04",
+  "title": "Masonry",
+  "group": "Structural"
+ },
+ {
+  "division": "05",
+  "title": "Metals",
+  "group": "Structural"
+ },
+ {
+  "division": "06",
+  "title": "Wood Plastics and Composites",
+  "group": "Structural"
+ },
+ {
+  "division": "07",
+  "title": "Thermal and Moisture Protection",
+  "group": "Envelope"
+ },
+ {
+  "division": "08",
+  "title": "Openings",
+  "group": "Envelope"
+ },
+ {
+  "division": "09",
+  "title": "Finishes",
+  "group": "Interior"
+ },
+ {
+  "division": "10",
+  "title": "Specialties",
+  "group": "Interior"
+ },
+ {
+  "division": "11",
+  "title": "Equipment",
+  "group": "Interior"
+ },
+ {
+  "division": "12",
+  "title": "Furnishings",
+  "group": "Interior"
+ },
+ {
+  "division": "13",
+  "title": "Special Construction",
+  "group": "Special"
+ },
+ {
+  "division": "14",
+  "title": "Conveying Equipment",
+  "group": "Special"
+ },
+ {
+  "division": "21",
+  "title": "Fire Suppression",
+  "group": "Mechanical Electrical Plumbing"
+ },
+ {
+  "division": "22",
+  "title": "Plumbing",
+  "group": "Mechanical Electrical Plumbing"
+ },
+ {
+  "division": "23",
+  "title": "Heating Ventilating and Air Conditioning",
+  "group": "Mechanical Electrical Plumbing"
+ },
+ {
+  "division": "25",
+  "title": "Integrated Automation",
+  "group": "Mechanical Electrical Plumbing"
+ },
+ {
+  "division": "26",
+  "title": "Electrical",
+  "group": "Mechanical Electrical Plumbing"
+ },
+ {
+  "division": "27",
+  "title": "Communications",
+  "group": "Mechanical Electrical Plumbing"
+ },
+ {
+  "division": "28",
+  "title": "Electronic Safety and Security",
+  "group": "Mechanical Electrical Plumbing"
+ },
+ {
+  "division": "31",
+  "title": "Earthwork",
+  "group": "Site"
+ },
+ {
+  "division": "32",
+  "title": "Exterior Improvements",
+  "group": "Site"
+ },
+ {
+  "division": "33",
+  "title": "Utilities",
+  "group": "Site"
+ },
+ {
+  "division": "34",
+  "title": "Transportation",
+  "group": "Site"
+ },
+ {
+  "division": "35",
+  "title": "Waterway and Marine Construction",
+  "group": "Site"
+ },
+ {
+  "division": "40",
+  "title": "Process Interconnections",
+  "group": "Process"
+ },
+ {
+  "division": "41",
+  "title": "Material Processing and Handling Equipment",
+  "group": "Process"
+ },
+ {
+  "division": "42",
+  "title": "Process Heating Cooling and Drying Equipment",
+  "group": "Process"
+ },
+ {
+  "division": "43",
+  "title": "Process Gas and Liquid Handling Purification and Storage Equipment",
+  "group": "Process"
+ },
+ {
+  "division": "44",
+  "title": "Pollution and Waste Control Equipment",
+  "group": "Process"
+ },
+ {
+  "division": "45",
+  "title": "Industry-Specific Manufacturing Equipment",
+  "group": "Process"
+ },
+ {
+  "division": "46",
+  "title": "Water and Wastewater Equipment",
+  "group": "Process"
+ },
+ {
+  "division": "48",
+  "title": "Electrical Power Generation",
+  "group": "Process"
+ }
+]

@@ -1,0 +1,524 @@
+[
+ {
+  "term": "360 capture",
+  "category": "Field",
+  "definition": "A dated panoramic photographic record of site conditions, useful for progress evidence and for resolving disputes about existing conditions.",
+  "usedIn": "Field and progress"
+ },
+ {
+  "term": "4D",
+  "category": "Technology",
+  "definition": "A construction model or schedule linked to time, so the sequence can be viewed and checked before it is built.",
+  "usedIn": "Planning"
+ },
+ {
+  "term": "AHJ (Authority Having Jurisdiction)",
+  "category": "Permits",
+  "definition": "The body that reviews plans, issues permits and performs inspections, whether municipal, county or state.",
+  "usedIn": "Permits and inspections"
+ },
+ {
+  "term": "Allowance",
+  "category": "Contracts",
+  "definition": "A stated sum in the contract for work that cannot be priced precisely yet. Unspent allowance is usually returned to the owner, unlike a contingency.",
+  "usedIn": "Estimating and contracts"
+ },
+ {
+  "term": "ASI (Architect's Supplemental Instruction)",
+  "category": "Contracts",
+  "definition": "A written instruction clarifying or interpreting the documents. If it changes cost or time, it should be issued as a change order rather than an ASI.",
+  "usedIn": "Contract administration"
+ },
+ {
+  "term": "Backcharge",
+  "category": "Commercial",
+  "definition": "Cost a contractor deducts from a subcontractor for work the contractor had to complete or repair. It needs notice requirements met to be defensible.",
+  "usedIn": "Subcontract management"
+ },
+ {
+  "term": "Beneficial occupancy",
+  "category": "Contracts",
+  "definition": "The owner's use or occupancy of part of the work before substantial completion, which often shifts insurance, security and damage responsibility.",
+  "usedIn": "Contract administration"
+ },
+ {
+  "term": "Bid bond",
+  "category": "Commercial",
+  "definition": "A surety guarantee that a bidder will enter the contract if awarded, usually a percentage of the bid amount.",
+  "usedIn": "Bidding"
+ },
+ {
+  "term": "Bid leveling",
+  "category": "Estimating",
+  "definition": "Normalising competing bids into a like-for-like comparison by adding missing scope, adjusting for exclusions and correcting qualifications.",
+  "usedIn": "Bidding"
+ },
+ {
+  "term": "BIM (Building Information Model)",
+  "category": "Technology",
+  "definition": "A coordinated digital model of the building. Its value on site depends on whether somebody maintains it as the design changes.",
+  "usedIn": "Design and coordination"
+ },
+ {
+  "term": "Burden (labour burden)",
+  "category": "Cost control",
+  "definition": "The cost of employing labour beyond the base wage, including payroll taxes, insurance, benefits and paid time off. Loaded rates are used for forecasting, not base wages.",
+  "usedIn": "Estimating and job cost"
+ },
+ {
+  "term": "Certified payroll",
+  "category": "Compliance",
+  "definition": "Weekly payroll reporting required on prevailing-wage projects, submitted under penalty of perjury.",
+  "usedIn": "Compliance"
+ },
+ {
+  "term": "Change directive",
+  "category": "Contracts",
+  "definition": "A written instruction to proceed with a change before price and time are agreed. The work is certain, the commercial outcome is not.",
+  "usedIn": "Contract administration"
+ },
+ {
+  "term": "Change order",
+  "category": "Contracts",
+  "definition": "An executed amendment to the contract adjusting scope, price, time or both. Until it is executed, the work is unprotected.",
+  "usedIn": "Contract administration and cost control"
+ },
+ {
+  "term": "Clash detection",
+  "category": "Technology",
+  "definition": "Automated checking of the model for elements occupying the same space, such as a duct routing through a beam.",
+  "usedIn": "Design and coordination"
+ },
+ {
+  "term": "Competent person",
+  "category": "Safety",
+  "definition": "A person capable of identifying hazards in the workplace and authorised to take prompt corrective action. The term carries specific meaning in safety regulation.",
+  "usedIn": "Safety"
+ },
+ {
+  "term": "Composite rate",
+  "category": "Estimating",
+  "definition": "A blended hourly rate for a crew of different trades or classifications, used where individual rates would be impractical.",
+  "usedIn": "Estimating"
+ },
+ {
+  "term": "Concurrent delay",
+  "category": "Contracts",
+  "definition": "Two or more delaying events overlapping in time, at least one of which is the owner's responsibility. It complicates entitlement to time and money.",
+  "usedIn": "Claims and contract administration"
+ },
+ {
+  "term": "Constructability review",
+  "category": "Preconstruction",
+  "definition": "A review of the documents for buildability before construction starts, ideally with the people who will build the work.",
+  "usedIn": "Preconstruction"
+ },
+ {
+  "term": "Contingency",
+  "category": "Estimating",
+  "definition": "An amount reserved for known unknowns. It is not an allowance, and it is not a substitute for fixing a bad estimate.",
+  "usedIn": "Estimating and cost control"
+ },
+ {
+  "term": "Cost code",
+  "category": "Cost control",
+  "definition": "The accounting label that ties a cost to a specific item of work, so actuals can be compared with the estimate. Forecasts inherit the quality of this coding.",
+  "usedIn": "Job cost"
+ },
+ {
+  "term": "Cost-loaded schedule",
+  "category": "Schedule",
+  "definition": "A schedule with the value or cost of each activity attached, used to generate billing and cash-flow curves.",
+  "usedIn": "Schedule and finance"
+ },
+ {
+  "term": "CPI (Cost Performance Index)",
+  "category": "Cost control",
+  "definition": "Earned value divided by actual cost. Above one means the work cost less than planned.",
+  "usedIn": "Cost control and forecasting"
+ },
+ {
+  "term": "Crew day rate",
+  "category": "Estimating",
+  "definition": "The cost of a crew for one day, including labour, equipment and burden. Common in pipeline, earthwork and highway estimating.",
+  "usedIn": "Estimating"
+ },
+ {
+  "term": "Critical path",
+  "category": "Schedule",
+  "definition": "The sequence of activities whose delay delays the project finish, normally the longest path through the network with no total float.",
+  "usedIn": "Schedule"
+ },
+ {
+  "term": "CSI MasterFormat",
+  "category": "Classification",
+  "definition": "The North American numbering system for organising construction work into divisions and sections, licensed from CSI. This repository maps to division titles only.",
+  "usedIn": "Estimating and specifications"
+ },
+ {
+  "term": "Davis-Bacon Act",
+  "category": "Compliance",
+  "definition": "US federal law requiring prevailing wages on federally funded construction contracts above a threshold.",
+  "usedIn": "Compliance"
+ },
+ {
+  "term": "DBE / MBE / WBE",
+  "category": "Compliance",
+  "definition": "Disadvantaged, minority and women business enterprise classifications, used for participation goals on many publicly funded projects.",
+  "usedIn": "Compliance and bidding"
+ },
+ {
+  "term": "Deferred submittal",
+  "category": "Schedule",
+  "definition": "A portion of the work designed or detailed by a subcontractor and submitted after the main submittal cycle, such as a curtain wall or an elevator.",
+  "usedIn": "Procurement"
+ },
+ {
+  "term": "Design-build",
+  "category": "Delivery",
+  "definition": "A delivery method where one entity is responsible for both design and construction under a single contract.",
+  "usedIn": "Contracts and delivery"
+ },
+ {
+  "term": "DSO (Days Sales Outstanding)",
+  "category": "Finance",
+  "definition": "Average days between billing and collection, calculated as receivables divided by daily revenue. A measure of how long your cash is out.",
+  "usedIn": "Finance"
+ },
+ {
+  "term": "EAC (Estimate At Completion)",
+  "category": "Cost control",
+  "definition": "The forecast total cost of the work at completion, built from actuals, commitments and the remaining cost to complete.",
+  "usedIn": "Cost control and forecasting"
+ },
+ {
+  "term": "Earned value (EV)",
+  "category": "Cost control",
+  "definition": "The budgeted value of work actually performed to date, as distinct from the cost of performing it.",
+  "usedIn": "Cost control"
+ },
+ {
+  "term": "EMR (Experience Modification Rate)",
+  "category": "Safety",
+  "definition": "An insurance rating factor comparing a company's loss history with its industry. Frequently used in prequalification and sometimes in bid scoring.",
+  "usedIn": "Safety and prequalification"
+ },
+ {
+  "term": "ETC (Estimate To Complete)",
+  "category": "Cost control",
+  "definition": "The remaining cost to finish the work, equal to the estimate at completion less actual cost to date.",
+  "usedIn": "Cost control"
+ },
+ {
+  "term": "Float",
+  "category": "Schedule",
+  "definition": "Total float is how long an activity can slip without delaying completion; free float is how long it can slip without delaying the next activity.",
+  "usedIn": "Schedule and claims"
+ },
+ {
+  "term": "Force majeure",
+  "category": "Contracts",
+  "definition": "A contractual clause excusing performance for events beyond either party's control, such as natural disasters, with notice obligations attached.",
+  "usedIn": "Contracts"
+ },
+ {
+  "term": "Front-loading",
+  "category": "Commercial",
+  "definition": "Weighting a schedule of values so early payments exceed the work actually in place. It helps cash flow and damages credibility if challenged.",
+  "usedIn": "Commercial management"
+ },
+ {
+  "term": "G702",
+  "category": "Documents",
+  "definition": "The AIA Application and Certificate for Payment, which summarises the contract sum, retainage and the amount due.",
+  "usedIn": "Billing"
+ },
+ {
+  "term": "G703",
+  "category": "Documents",
+  "definition": "The AIA Continuation Sheet that lists the schedule of values with work completed and stored materials per line.",
+  "usedIn": "Billing"
+ },
+ {
+  "term": "General conditions",
+  "category": "Contracts",
+  "definition": "The contract terms covering rights, obligations, payment and dispute resolution, as distinct from the scope of work.",
+  "usedIn": "Contracts"
+ },
+ {
+  "term": "GMP (Guaranteed Maximum Price)",
+  "category": "Delivery",
+  "definition": "A contract form capping the price, often with a shared savings arrangement and a contingency controlled jointly.",
+  "usedIn": "Contracts and delivery"
+ },
+ {
+  "term": "Hard costs",
+  "category": "Estimating",
+  "definition": "Costs of physical construction: labour, material, equipment and subcontracts.",
+  "usedIn": "Estimating and finance"
+ },
+ {
+  "term": "JHA (Job Hazard Analysis)",
+  "category": "Safety",
+  "definition": "A written breakdown of a task into steps with the hazards and controls for each. Task-specific, not a generic template.",
+  "usedIn": "Safety"
+ },
+ {
+  "term": "Leading indicator",
+  "category": "Safety",
+  "definition": "A measure of prevention activity, such as inspections completed or near misses reported, as opposed to an outcome such as a recordable injury.",
+  "usedIn": "Safety"
+ },
+ {
+  "term": "Letter of intent",
+  "category": "Contracts",
+  "definition": "A document expressing intent to contract. Whether it creates obligations depends on its wording, so it should be reviewed before work begins on its basis.",
+  "usedIn": "Contracts"
+ },
+ {
+  "term": "Lien waiver",
+  "category": "Commercial",
+  "definition": "A document releasing mechanics lien rights, in conditional or unconditional and progress or final form. Unconditional waivers should not be signed before payment clears.",
+  "usedIn": "Commercial management"
+ },
+ {
+  "term": "Liquidated damages",
+  "category": "Contracts",
+  "definition": "A pre-agreed sum per day for late completion, enforceable where it is a genuine pre-estimate of loss.",
+  "usedIn": "Contracts and schedule"
+ },
+ {
+  "term": "LOD (Level of Development)",
+  "category": "Technology",
+  "definition": "A scale describing how much detail and reliability a model element carries at a given stage, such as LOD 350 for fabrication-level coordination.",
+  "usedIn": "Design and coordination"
+ },
+ {
+  "term": "Long-lead item",
+  "category": "Procurement",
+  "definition": "Equipment or material with a procurement duration that can drive the schedule, such as switchgear, elevators or curtain wall.",
+  "usedIn": "Procurement and schedule"
+ },
+ {
+  "term": "Look-ahead schedule",
+  "category": "Schedule",
+  "definition": "A short-interval plan, commonly three to six weeks, of what will actually be built next, used to remove constraints before they bite.",
+  "usedIn": "Field planning"
+ },
+ {
+  "term": "Mobilization",
+  "category": "Contracts",
+  "definition": "The preparatory phase of bringing labour, equipment and facilities to site, often billed as a separate schedule-of-values line.",
+  "usedIn": "Contracts and billing"
+ },
+ {
+  "term": "No-damage-for-delay clause",
+  "category": "Contracts",
+  "definition": "A contract clause barring delay damages. Enforcement varies by jurisdiction and there are recognised exceptions.",
+  "usedIn": "Contracts and claims"
+ },
+ {
+  "term": "Notice to proceed",
+  "category": "Contracts",
+  "definition": "Written instruction from the owner to begin the work, which usually starts the contract time.",
+  "usedIn": "Contracts and schedule"
+ },
+ {
+  "term": "O&P (Overhead and Profit)",
+  "category": "Estimating",
+  "definition": "The contractor's indirect cost and fee added to a change or a cost-plus arrangement.",
+  "usedIn": "Estimating and change orders"
+ },
+ {
+  "term": "Overbilling",
+  "category": "Finance",
+  "definition": "Billing more than the value of work performed. Cash-positive now, and a liability in the work in progress report.",
+  "usedIn": "Finance"
+ },
+ {
+  "term": "Pay application",
+  "category": "Finance",
+  "definition": "The periodic submission requesting payment, usually on a G702 and G703 or an equivalent owner form.",
+  "usedIn": "Billing"
+ },
+ {
+  "term": "Pay-if-paid",
+  "category": "Contracts",
+  "definition": "A clause making payment by the owner a condition precedent to payment down the chain. Enforceability varies by jurisdiction.",
+  "usedIn": "Subcontracts"
+ },
+ {
+  "term": "Pay-when-paid",
+  "category": "Contracts",
+  "definition": "A clause setting the timing of payment down the chain once the owner pays, as distinct from making payment conditional.",
+  "usedIn": "Subcontracts"
+ },
+ {
+  "term": "PCO (Potential Change Order)",
+  "category": "Contracts",
+  "definition": "A priced change that has not yet been executed. Tracked separately so unapproved change exposure is visible rather than absorbed.",
+  "usedIn": "Cost control"
+ },
+ {
+  "term": "Percentage-of-completion",
+  "category": "Finance",
+  "definition": "A revenue recognition method recognising income in proportion to costs or progress, with a WIP schedule reconciling billed and earned amounts.",
+  "usedIn": "Finance"
+ },
+ {
+  "term": "Performance bond",
+  "category": "Commercial",
+  "definition": "A surety guarantee of performance, usually for the full contract value, called in when the contractor fails to perform.",
+  "usedIn": "Contracts"
+ },
+ {
+  "term": "Point cloud",
+  "category": "Technology",
+  "definition": "A dense set of measured points captured by laser scanning, used for as-built verification and dimensioning existing conditions.",
+  "usedIn": "Survey and verification"
+ },
+ {
+  "term": "Production rate",
+  "category": "Estimating",
+  "definition": "Units of work installed per unit of time by a defined crew, the basis for durations and labour cost. Your own history beats published tables.",
+  "usedIn": "Estimating"
+ },
+ {
+  "term": "Punch list",
+  "category": "Quality",
+  "definition": "The list of incomplete, defective or missing work identified at substantial completion and closed out before final payment.",
+  "usedIn": "Closeout"
+ },
+ {
+  "term": "Quantity takeoff",
+  "category": "Estimating",
+  "definition": "Measuring quantities of work from the drawings and specifications, item by item, before pricing.",
+  "usedIn": "Estimating"
+ },
+ {
+  "term": "Retainage",
+  "category": "Finance",
+  "definition": "A percentage withheld from each progress payment, released at milestones such as substantial completion and final completion.",
+  "usedIn": "Finance and contracts"
+ },
+ {
+  "term": "RFI (Request for Information)",
+  "category": "Documents",
+  "definition": "A formal question about the documents. Late answers are a common cause of delay, so RFI ageing is worth tracking.",
+  "usedIn": "Contract administration"
+ },
+ {
+  "term": "Schedule of values",
+  "category": "Finance",
+  "definition": "The itemised breakdown of the contract sum used as the basis for progress billing, ideally aligned with the cost estimate.",
+  "usedIn": "Billing"
+ },
+ {
+  "term": "Shop drawing",
+  "category": "Documents",
+  "definition": "A contractor or subcontractor drawing showing fabrication or installation detail, reviewed by the design team for conformance.",
+  "usedIn": "Procurement"
+ },
+ {
+  "term": "Soft costs",
+  "category": "Finance",
+  "definition": "Non-construction costs such as design fees, permits, legal and financing.",
+  "usedIn": "Finance"
+ },
+ {
+  "term": "Special inspection",
+  "category": "Quality",
+  "definition": "Independent inspection of specified work such as welds, structural masonry or firestopping, required by code on many projects.",
+  "usedIn": "Quality and compliance"
+ },
+ {
+  "term": "Subcontractor default insurance",
+  "category": "Commercial",
+  "definition": "Insurance that covers the cost of a subcontractor default, used as an alternative to requiring performance bonds from every trade.",
+  "usedIn": "Commercial management"
+ },
+ {
+  "term": "Submittal",
+  "category": "Documents",
+  "definition": "Product data, samples or drawings submitted for review before installation, with a review cycle that belongs in the schedule.",
+  "usedIn": "Procurement"
+ },
+ {
+  "term": "Substantial completion",
+  "category": "Contracts",
+  "definition": "The stage at which the work is sufficiently complete for the owner to use it for its intended purpose. It normally triggers warranties, retainage release and handover.",
+  "usedIn": "Contracts and closeout"
+ },
+ {
+  "term": "T&M (Time and Materials)",
+  "category": "Contracts",
+  "definition": "Payment based on actual labour hours and material cost plus an agreed markup, used where scope cannot be defined in advance.",
+  "usedIn": "Contracts and change orders"
+ },
+ {
+  "term": "TCO (Temporary Certificate of Occupancy)",
+  "category": "Permits",
+  "definition": "Permission to occupy all or part of a building before all conditions of the final certificate are satisfied.",
+  "usedIn": "Closeout"
+ },
+ {
+  "term": "Three week lookahead",
+  "category": "Schedule",
+  "definition": "A rolling short-interval plan that the field team owns. The single most useful schedule artefact on most jobs.",
+  "usedIn": "Field planning"
+ },
+ {
+  "term": "Toolbox talk",
+  "category": "Safety",
+  "definition": "A short, task-relevant safety briefing delivered before work. Task-specific talks land better than generic ones.",
+  "usedIn": "Safety"
+ },
+ {
+  "term": "Total float",
+  "category": "Schedule",
+  "definition": "The amount of time an activity can be delayed without delaying project completion. Consumed float is a leading indicator of trouble.",
+  "usedIn": "Schedule"
+ },
+ {
+  "term": "TRIR / DART",
+  "category": "Safety",
+  "definition": "Total recordable incident rate and days away, restricted or transferred rate, both normalised per 200,000 hours worked.",
+  "usedIn": "Safety"
+ },
+ {
+  "term": "Turnover package",
+  "category": "Closeout",
+  "definition": "The assembled closeout documentation: as-builts, warranties, O&M manuals, test results and spare parts.",
+  "usedIn": "Closeout"
+ },
+ {
+  "term": "Unapproved change order",
+  "category": "Cost control",
+  "definition": "Work performed on direction without an executed change order. One of the most common ways a job looks healthy until its final month.",
+  "usedIn": "Cost control"
+ },
+ {
+  "term": "Unbalanced bid",
+  "category": "Commercial",
+  "definition": "A bid pricing some items above and others below cost to improve cash flow, or to exploit an anticipated quantity change.",
+  "usedIn": "Bidding"
+ },
+ {
+  "term": "Underbilling",
+  "category": "Finance",
+  "definition": "Billing less than the value of work performed: a receivable in the work in progress report, and a cash-flow problem.",
+  "usedIn": "Finance"
+ },
+ {
+  "term": "WBS (Work Breakdown Structure)",
+  "category": "Planning",
+  "definition": "The hierarchical decomposition of scope into manageable pieces, commonly aligned with cost codes and the schedule.",
+  "usedIn": "Planning and cost control"
+ },
+ {
+  "term": "WIP (Work In Progress)",
+  "category": "Finance",
+  "definition": "The report comparing cost and earned revenue with billings, showing over- or under-billed positions across jobs.",
+  "usedIn": "Finance"
+ }
+]

@@ -1,0 +1,370 @@
+[
+ {
+  "scopeItem": "Clearing and grubbing",
+  "csiDivision": "31",
+  "trade": "Sitework",
+  "payUnit": "ACRE",
+  "measureBasis": "plan area",
+  "notes": "Measured in place; strip depth excluded"
+ },
+ {
+  "scopeItem": "Bulk excavation",
+  "csiDivision": "31",
+  "trade": "Sitework",
+  "payUnit": "CY",
+  "measureBasis": "bank volume",
+  "notes": "Bank measure, not loose; swell allowance applied separately"
+ },
+ {
+  "scopeItem": "Structural fill",
+  "csiDivision": "31",
+  "trade": "Sitework",
+  "payUnit": "CY",
+  "measureBasis": "compacted volume",
+  "notes": "Compacted in place, tested lifts"
+ },
+ {
+  "scopeItem": "Topsoil strip and stockpile",
+  "csiDivision": "31",
+  "trade": "Sitework",
+  "payUnit": "CY",
+  "measureBasis": "loose volume",
+  "notes": "Stockpile volume with swell"
+ },
+ {
+  "scopeItem": "Sewer and water mains",
+  "csiDivision": "33",
+  "trade": "Utilities",
+  "payUnit": "LF",
+  "measureBasis": "centerline length",
+  "notes": "Depth and bedding class priced separately"
+ },
+ {
+  "scopeItem": "Reinforced concrete footings",
+  "csiDivision": "03",
+  "trade": "Concrete",
+  "payUnit": "CY",
+  "measureBasis": "net concrete volume",
+  "notes": "Formwork and rebar measured separately"
+ },
+ {
+  "scopeItem": "Concrete slab on grade",
+  "csiDivision": "03",
+  "trade": "Concrete",
+  "payUnit": "SF",
+  "measureBasis": "plan area",
+  "notes": "Thickness and reinforcement stated in the scope description"
+ },
+ {
+  "scopeItem": "Concrete slab on deck",
+  "csiDivision": "03",
+  "trade": "Concrete",
+  "payUnit": "SF",
+  "measureBasis": "plan area",
+  "notes": "Deck and shear studs excluded unless stated"
+ },
+ {
+  "scopeItem": "Concrete formwork",
+  "csiDivision": "03",
+  "trade": "Concrete",
+  "payUnit": "SF",
+  "measureBasis": "contact area",
+  "notes": "Contact area of forms, not slab area"
+ },
+ {
+  "scopeItem": "Reinforcing steel",
+  "csiDivision": "03",
+  "trade": "Concrete",
+  "payUnit": "TON",
+  "measureBasis": "installed weight",
+  "notes": "Includes laps and waste; exclude chairs unless stated"
+ },
+ {
+  "scopeItem": "Masonry walls",
+  "csiDivision": "04",
+  "trade": "Masonry",
+  "payUnit": "SF",
+  "measureBasis": "wall face area",
+  "notes": "Openings deducted above a stated threshold"
+ },
+ {
+  "scopeItem": "Masonry veneer",
+  "csiDivision": "04",
+  "trade": "Masonry",
+  "payUnit": "SF",
+  "measureBasis": "elevation area",
+  "notes": "Anchors and flashing listed separately"
+ },
+ {
+  "scopeItem": "Structural steel",
+  "csiDivision": "05",
+  "trade": "Steel",
+  "payUnit": "TON",
+  "measureBasis": "erected weight",
+  "notes": "Connection design and painting excluded unless stated"
+ },
+ {
+  "scopeItem": "Steel decking",
+  "csiDivision": "05",
+  "trade": "Steel",
+  "payUnit": "SF",
+  "measureBasis": "deck area",
+  "notes": "Measured after openings and penetrations"
+ },
+ {
+  "scopeItem": "Metal stud framing",
+  "csiDivision": "09",
+  "trade": "Drywall",
+  "payUnit": "SF",
+  "measureBasis": "wall face area",
+  "notes": "One side for a single-sided measure, both faces for partitions"
+ },
+ {
+  "scopeItem": "Gypsum board",
+  "csiDivision": "09",
+  "trade": "Drywall",
+  "payUnit": "SF",
+  "measureBasis": "boarded area",
+  "notes": "Board area including joints, excludes finish"
+ },
+ {
+  "scopeItem": "Acoustic ceiling",
+  "csiDivision": "09",
+  "trade": "Ceilings",
+  "payUnit": "SF",
+  "measureBasis": "ceiling area",
+  "notes": "Grid and tile measured together unless listed separately"
+ },
+ {
+  "scopeItem": "Suspended acoustic grid",
+  "csiDivision": "09",
+  "trade": "Ceilings",
+  "payUnit": "SF",
+  "measureBasis": "ceiling area",
+  "notes": "Perimeter trim and hangers included"
+ },
+ {
+  "scopeItem": "Flooring",
+  "csiDivision": "09",
+  "trade": "Flooring",
+  "payUnit": "SF",
+  "measureBasis": "installed area",
+  "notes": "Allowance for waste stated in the scope"
+ },
+ {
+  "scopeItem": "Paint and coatings",
+  "csiDivision": "09",
+  "trade": "Paint",
+  "payUnit": "SF",
+  "measureBasis": "substrate area",
+  "notes": "Number of coats stated; primer listed separately"
+ },
+ {
+  "scopeItem": "Roofing membrane",
+  "csiDivision": "07",
+  "trade": "Roofing",
+  "payUnit": "SQ",
+  "measureBasis": "roof area",
+  "notes": "Square equals 100 square feet; upstands and flashings excluded"
+ },
+ {
+  "scopeItem": "Waterproofing",
+  "csiDivision": "07",
+  "trade": "Waterproofing",
+  "payUnit": "SF",
+  "measureBasis": "treatment area",
+  "notes": "Surface preparation stated separately"
+ },
+ {
+  "scopeItem": "Spray foam insulation",
+  "csiDivision": "07",
+  "trade": "Insulation",
+  "payUnit": "SF",
+  "measureBasis": "treated area",
+  "notes": "Thickness and board feet stated where priced by volume"
+ },
+ {
+  "scopeItem": "Insulation",
+  "csiDivision": "07",
+  "trade": "Insulation",
+  "payUnit": "SF",
+  "measureBasis": "treated area",
+  "notes": "R-value stated in the scope description"
+ },
+ {
+  "scopeItem": "Aluminium windows",
+  "csiDivision": "08",
+  "trade": "Glazing",
+  "payUnit": "EA",
+  "measureBasis": "count",
+  "notes": "Sizes and glazing type specified per type rather than per unit"
+ },
+ {
+  "scopeItem": "Glazed curtain wall",
+  "csiDivision": "08",
+  "trade": "Glazing",
+  "payUnit": "SF",
+  "measureBasis": "elevation area",
+  "notes": "Frames, glass and sealants measured together"
+ },
+ {
+  "scopeItem": "Doors frames and hardware",
+  "csiDivision": "08",
+  "trade": "Doors",
+  "payUnit": "EA",
+  "measureBasis": "count",
+  "notes": "Sets priced as a whole with hardware schedule reference"
+ },
+ {
+  "scopeItem": "Fire sprinkler piping",
+  "csiDivision": "21",
+  "trade": "Fire Protection",
+  "payUnit": "LF",
+  "measureBasis": "pipe length",
+  "notes": "Heads and valves counted separately"
+ },
+ {
+  "scopeItem": "Fire sprinkler heads",
+  "csiDivision": "21",
+  "trade": "Fire Protection",
+  "payUnit": "EA",
+  "measureBasis": "count",
+  "notes": "Coverage density stated in the scope"
+ },
+ {
+  "scopeItem": "Plumbing fixture rough-in",
+  "csiDivision": "22",
+  "trade": "Plumbing",
+  "payUnit": "EA",
+  "measureBasis": "count",
+  "notes": "Fixture carrier and venting included per fixture type"
+ },
+ {
+  "scopeItem": "Sanitary drainage",
+  "csiDivision": "22",
+  "trade": "Plumbing",
+  "payUnit": "LF",
+  "measureBasis": "pipe length",
+  "notes": "Fittings and hangers included; excavation excluded"
+ },
+ {
+  "scopeItem": "Water distribution",
+  "csiDivision": "22",
+  "trade": "Plumbing",
+  "payUnit": "LF",
+  "measureBasis": "pipe length",
+  "notes": "Insulation and valving listed separately"
+ },
+ {
+  "scopeItem": "Ductwork",
+  "csiDivision": "23",
+  "trade": "HVAC",
+  "payUnit": "LB",
+  "measureBasis": "sheet metal weight",
+  "notes": "Duct weight basis; insulation listed separately"
+ },
+ {
+  "scopeItem": "HVAC equipment",
+  "csiDivision": "23",
+  "trade": "HVAC",
+  "payUnit": "EA",
+  "measureBasis": "count",
+  "notes": "Curb, rigging and commissioning connections excluded unless stated"
+ },
+ {
+  "scopeItem": "Refrigerant piping",
+  "csiDivision": "23",
+  "trade": "HVAC",
+  "payUnit": "LF",
+  "measureBasis": "pipe length",
+  "notes": "Insulation and hangers included"
+ },
+ {
+  "scopeItem": "Electrical feeders",
+  "csiDivision": "26",
+  "trade": "Electrical",
+  "payUnit": "LF",
+  "measureBasis": "conduit or cable length",
+  "notes": "Terminations priced separately"
+ },
+ {
+  "scopeItem": "Branch wiring devices",
+  "csiDivision": "26",
+  "trade": "Electrical",
+  "payUnit": "EA",
+  "measureBasis": "count",
+  "notes": "Per device with plate; circuiting excluded"
+ },
+ {
+  "scopeItem": "Lighting fixtures",
+  "csiDivision": "26",
+  "trade": "Electrical",
+  "payUnit": "EA",
+  "measureBasis": "count",
+  "notes": "Rough-in per fixture excluded unless stated"
+ },
+ {
+  "scopeItem": "Switchgear and panels",
+  "csiDivision": "26",
+  "trade": "Electrical",
+  "payUnit": "EA",
+  "measureBasis": "count",
+  "notes": "Concrete housekeeping pads and grounding listed separately"
+ },
+ {
+  "scopeItem": "Grounding and bonding",
+  "csiDivision": "26",
+  "trade": "Electrical",
+  "payUnit": "LS",
+  "measureBasis": "lump sum",
+  "notes": "Used where measurement is impractical"
+ },
+ {
+  "scopeItem": "Site lighting",
+  "csiDivision": "26",
+  "trade": "Electrical",
+  "payUnit": "EA",
+  "measureBasis": "count",
+  "notes": "Foundations and pole assemblies listed separately"
+ },
+ {
+  "scopeItem": "Elevator equipment",
+  "csiDivision": "14",
+  "trade": "Conveying",
+  "payUnit": "EA",
+  "measureBasis": "count",
+  "notes": "Hoistway construction and power supply excluded"
+ },
+ {
+  "scopeItem": "Demolition selective",
+  "csiDivision": "02",
+  "trade": "Demolition",
+  "payUnit": "SF",
+  "measureBasis": "floor area",
+  "notes": "Hazardous material abatement excluded"
+ },
+ {
+  "scopeItem": "Concrete saw cutting",
+  "csiDivision": "02",
+  "trade": "Demolition",
+  "payUnit": "LF",
+  "measureBasis": "cut length",
+  "notes": "Thickness stated; disposal listed separately"
+ },
+ {
+  "scopeItem": "Testing and inspection",
+  "csiDivision": "01",
+  "trade": "General Requirements",
+  "payUnit": "LS",
+  "measureBasis": "lump sum",
+  "notes": "Scope by discipline and frequency stated"
+ },
+ {
+  "scopeItem": "Temporary facilities",
+  "csiDivision": "01",
+  "trade": "General Requirements",
+  "payUnit": "LS",
+  "measureBasis": "lump sum",
+  "notes": "Duration stated in the scope description"
+ }
+]

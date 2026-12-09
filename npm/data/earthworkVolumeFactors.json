@@ -1,0 +1,58 @@
+[
+ {
+  "material": "Common earth",
+  "bankToLooseLowPercent": 15,
+  "bankToLooseHighPercent": 25,
+  "compactedShrinkLowPercent": 5,
+  "compactedShrinkHighPercent": 15,
+  "notes": "Swell depends on moisture and handling method"
+ },
+ {
+  "material": "Sand and gravel",
+  "bankToLooseLowPercent": 10,
+  "bankToLooseHighPercent": 15,
+  "compactedShrinkLowPercent": 5,
+  "compactedShrinkHighPercent": 10,
+  "notes": "Granular soils swell less than cohesive soils"
+ },
+ {
+  "material": "Clay",
+  "bankToLooseLowPercent": 20,
+  "bankToLooseHighPercent": 30,
+  "compactedShrinkLowPercent": 10,
+  "compactedShrinkHighPercent": 20,
+  "notes": "Swell rises as moisture content increases"
+ },
+ {
+  "material": "Silty clay",
+  "bankToLooseLowPercent": 15,
+  "bankToLooseHighPercent": 25,
+  "compactedShrinkLowPercent": 8,
+  "compactedShrinkHighPercent": 18,
+  "notes": "Intermediate between clay and common earth"
+ },
+ {
+  "material": "Rock blasted",
+  "bankToLooseLowPercent": 40,
+  "bankToLooseHighPercent": 60,
+  "compactedShrinkLowPercent": 0,
+  "compactedShrinkHighPercent": 0,
+  "notes": "Rock does not shrink; it bulks permanently when broken"
+ },
+ {
+  "material": "Topsoil stripped",
+  "bankToLooseLowPercent": 10,
+  "bankToLooseHighPercent": 25,
+  "compactedShrinkLowPercent": 0,
+  "compactedShrinkHighPercent": 0,
+  "notes": "Stockpile volume includes a moisture and handling allowance"
+ },
+ {
+  "material": "Crushed stone base",
+  "bankToLooseLowPercent": 0,
+  "bankToLooseHighPercent": 0,
+  "compactedShrinkLowPercent": 15,
+  "compactedShrinkHighPercent": 25,
+  "notes": "Placed under compaction; use placed tons for payment"
+ }
+]

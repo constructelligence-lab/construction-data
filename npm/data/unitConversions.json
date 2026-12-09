@@ -1,0 +1,378 @@
+[
+ {
+  "category": "Length",
+  "fromUnit": "LF",
+  "toUnit": "SF",
+  "factor": 0,
+  "appliesTo": "linear to area",
+  "notes": "Not convertible without width; listed to prevent misuse"
+ },
+ {
+  "category": "Length",
+  "fromUnit": "FT",
+  "toUnit": "M",
+  "factor": 0.3048,
+  "appliesTo": "general",
+  "notes": "Exact"
+ },
+ {
+  "category": "Length",
+  "fromUnit": "M",
+  "toUnit": "FT",
+  "factor": 3.28084,
+  "appliesTo": "general",
+  "notes": "Reciprocal of above"
+ },
+ {
+  "category": "Length",
+  "fromUnit": "MI",
+  "toUnit": "FT",
+  "factor": 5280,
+  "appliesTo": "general",
+  "notes": "Exact"
+ },
+ {
+  "category": "Area",
+  "fromUnit": "SF",
+  "toUnit": "SY",
+  "factor": 0.111111,
+  "appliesTo": "general",
+  "notes": "Nine square feet per square yard"
+ },
+ {
+  "category": "Area",
+  "fromUnit": "SY",
+  "toUnit": "SF",
+  "factor": 9,
+  "appliesTo": "general",
+  "notes": "Exact"
+ },
+ {
+  "category": "Area",
+  "fromUnit": "SF",
+  "toUnit": "M2",
+  "factor": 0.092903,
+  "appliesTo": "general",
+  "notes": "Exact to six decimals"
+ },
+ {
+  "category": "Area",
+  "fromUnit": "SQ",
+  "toUnit": "SF",
+  "factor": 100,
+  "appliesTo": "roofing",
+  "notes": "One roofing square equals 100 square feet"
+ },
+ {
+  "category": "Area",
+  "fromUnit": "ACRE",
+  "toUnit": "SF",
+  "factor": 43560,
+  "appliesTo": "sitwork",
+  "notes": "Exact"
+ },
+ {
+  "category": "Volume",
+  "fromUnit": "CF",
+  "toUnit": "CY",
+  "factor": 0.037037,
+  "appliesTo": "general",
+  "notes": "Twenty-seven cubic feet per cubic yard"
+ },
+ {
+  "category": "Volume",
+  "fromUnit": "CY",
+  "toUnit": "CF",
+  "factor": 27,
+  "appliesTo": "general",
+  "notes": "Exact"
+ },
+ {
+  "category": "Volume",
+  "fromUnit": "CY",
+  "toUnit": "M3",
+  "factor": 0.764555,
+  "appliesTo": "general",
+  "notes": "Exact to six decimals"
+ },
+ {
+  "category": "Volume",
+  "fromUnit": "CF",
+  "toUnit": "GAL",
+  "factor": 7.48052,
+  "appliesTo": "water and liquids",
+  "notes": "US gallons"
+ },
+ {
+  "category": "Volume",
+  "fromUnit": "GAL",
+  "toUnit": "CF",
+  "factor": 0.133681,
+  "appliesTo": "liquids",
+  "notes": "Reciprocal of above"
+ },
+ {
+  "category": "Weight",
+  "fromUnit": "LB",
+  "toUnit": "TON",
+  "factor": 0.0005,
+  "appliesTo": "general",
+  "notes": "Short ton of 2000 pounds"
+ },
+ {
+  "category": "Weight",
+  "fromUnit": "TON",
+  "toUnit": "LB",
+  "factor": 2000,
+  "appliesTo": "general",
+  "notes": "Exact"
+ },
+ {
+  "category": "Weight",
+  "fromUnit": "TON",
+  "toUnit": "TONNE",
+  "factor": 0.907185,
+  "appliesTo": "general",
+  "notes": "Short ton to metric tonne"
+ },
+ {
+  "category": "Weight",
+  "fromUnit": "TONNE",
+  "toUnit": "TON",
+  "factor": 1.10231,
+  "appliesTo": "general",
+  "notes": "Metric tonne to short ton"
+ },
+ {
+  "category": "Mass per area",
+  "fromUnit": "PSF",
+  "toUnit": "KSF",
+  "factor": 0.001,
+  "appliesTo": "structural loading",
+  "notes": "Kips per square foot"
+ },
+ {
+  "category": "Pressure",
+  "fromUnit": "PSI",
+  "toUnit": "FT_HEAD",
+  "factor": 2.30666,
+  "appliesTo": "water and fluids",
+  "notes": "Feet of water column"
+ },
+ {
+  "category": "Pressure",
+  "fromUnit": "FT_HEAD",
+  "toUnit": "PSI",
+  "factor": 0.433528,
+  "appliesTo": "water and fluids",
+  "notes": "Reciprocal of above"
+ },
+ {
+  "category": "Volume per area",
+  "fromUnit": "CF_SF",
+  "toUnit": "IN",
+  "factor": 12,
+  "appliesTo": "civil and sitework",
+  "notes": "Cubic feet per square foot expressed in inches"
+ },
+ {
+  "category": "Density",
+  "fromUnit": "PCF",
+  "toUnit": "KG_M3",
+  "factor": 16.0185,
+  "appliesTo": "materials",
+  "notes": "Pounds per cubic foot to kilograms per cubic metre"
+ },
+ {
+  "category": "Energy",
+  "fromUnit": "KWH",
+  "toUnit": "BTU",
+  "factor": 3412.14,
+  "appliesTo": "mechanical and electrical",
+  "notes": "Approximate conversion in common use"
+ },
+ {
+  "category": "Power",
+  "fromUnit": "TON_REFRIG",
+  "toUnit": "BTU_HR",
+  "factor": 12000,
+  "appliesTo": "mechanical",
+  "notes": "One ton of refrigeration"
+ },
+ {
+  "category": "Power",
+  "fromUnit": "HP",
+  "toUnit": "W",
+  "factor": 745.7,
+  "appliesTo": "mechanical and electrical",
+  "notes": "Mechanical horsepower"
+ },
+ {
+  "category": "Angle",
+  "fromUnit": "DEGREE",
+  "toUnit": "PERCENT",
+  "factor": 1.74551,
+  "appliesTo": "civil and sitework",
+  "notes": "Percent slope is not linear in degrees"
+ },
+ {
+  "category": "Quantity",
+  "fromUnit": "EA",
+  "toUnit": "LS",
+  "factor": 0,
+  "appliesTo": "counting to lump sum",
+  "notes": "Not convertible; lump sum used where measurement is impractical"
+ },
+ {
+  "category": "Material",
+  "fromUnit": "CONCRETE_CY",
+  "toUnit": "CONCRETE_TON",
+  "factor": 2,
+  "appliesTo": "concrete",
+  "notes": "Normal-weight concrete at about 145 to 150 pounds per cubic foot; verify for lightweight mixes"
+ },
+ {
+  "category": "Material",
+  "fromUnit": "AGGREGATE_CY",
+  "toUnit": "AGGREGATE_TON",
+  "factor": 1.4,
+  "appliesTo": "aggregate",
+  "notes": "Range roughly 1.35 to 1.5 short tons per cubic yard by gradation and moisture"
+ },
+ {
+  "category": "Material",
+  "fromUnit": "ASPHALT_SY_IN",
+  "toUnit": "ASPHALT_TON",
+  "factor": 0.055,
+  "appliesTo": "asphalt paving",
+  "notes": "About 110 pounds per square yard per inch of compacted thickness"
+ },
+ {
+  "category": "Material",
+  "fromUnit": "REBAR_3",
+  "toUnit": "REBAR_LB_FT",
+  "factor": 0.376,
+  "appliesTo": "reinforcing",
+  "notes": "Number 3 bar; ASTM standard nominal weights"
+ },
+ {
+  "category": "Material",
+  "fromUnit": "REBAR_4",
+  "toUnit": "REBAR_LB_FT",
+  "factor": 0.668,
+  "appliesTo": "reinforcing",
+  "notes": "Number 4 bar"
+ },
+ {
+  "category": "Material",
+  "fromUnit": "REBAR_5",
+  "toUnit": "REBAR_LB_FT",
+  "factor": 1.043,
+  "appliesTo": "reinforcing",
+  "notes": "Number 5 bar"
+ },
+ {
+  "category": "Material",
+  "fromUnit": "REBAR_6",
+  "toUnit": "REBAR_LB_FT",
+  "factor": 1.502,
+  "appliesTo": "reinforcing",
+  "notes": "Number 6 bar"
+ },
+ {
+  "category": "Material",
+  "fromUnit": "REBAR_7",
+  "toUnit": "REBAR_LB_FT",
+  "factor": 2.044,
+  "appliesTo": "reinforcing",
+  "notes": "Number 7 bar"
+ },
+ {
+  "category": "Material",
+  "fromUnit": "REBAR_8",
+  "toUnit": "REBAR_LB_FT",
+  "factor": 2.67,
+  "appliesTo": "reinforcing",
+  "notes": "Number 8 bar"
+ },
+ {
+  "category": "Material",
+  "fromUnit": "REBAR_9",
+  "toUnit": "REBAR_LB_FT",
+  "factor": 3.4,
+  "appliesTo": "reinforcing",
+  "notes": "Number 9 bar"
+ },
+ {
+  "category": "Material",
+  "fromUnit": "REBAR_10",
+  "toUnit": "REBAR_LB_FT",
+  "factor": 4.303,
+  "appliesTo": "reinforcing",
+  "notes": "Number 10 bar"
+ },
+ {
+  "category": "Material",
+  "fromUnit": "REBAR_11",
+  "toUnit": "REBAR_LB_FT",
+  "factor": 5.313,
+  "appliesTo": "reinforcing",
+  "notes": "Number 11 bar"
+ },
+ {
+  "category": "Material",
+  "fromUnit": "STEEL_PLATE_LB",
+  "toUnit": "STEEL_PLATE_SF_IN",
+  "factor": 40.8,
+  "appliesTo": "steel",
+  "notes": "Pounds per square foot per inch of thickness at 490 pounds per cubic foot"
+ },
+ {
+  "category": "Material",
+  "fromUnit": "LUMBER_BF",
+  "toUnit": "CF",
+  "factor": 0.083333,
+  "appliesTo": "wood",
+  "notes": "Board foot equals 144 cubic inches"
+ },
+ {
+  "category": "Material",
+  "fromUnit": "DRYWALL_HALF_LB",
+  "toUnit": "DRYWALL_SF",
+  "factor": 1.6,
+  "appliesTo": "gypsum board",
+  "notes": "Nominal weight of half-inch board per square foot; verify by product data"
+ },
+ {
+  "category": "Material",
+  "fromUnit": "DRYWALL_FIVE_EIGHTH_LB",
+  "toUnit": "DRYWALL_SF",
+  "factor": 2.2,
+  "appliesTo": "gypsum board",
+  "notes": "Nominal weight of five-eighth inch board per square foot"
+ },
+ {
+  "category": "Material",
+  "fromUnit": "CMU_8X8X16",
+  "toUnit": "SF_WALL",
+  "factor": 1.125,
+  "appliesTo": "masonry",
+  "notes": "Blocks per square foot of wall including mortar joints"
+ },
+ {
+  "category": "Material",
+  "fromUnit": "BRICK_MODULAR",
+  "toUnit": "SF_WALL",
+  "factor": 6.75,
+  "appliesTo": "masonry",
+  "notes": "Modular brick per square foot of wall with nominal mortar joint"
+ },
+ {
+  "category": "Material",
+  "fromUnit": "CONCRETE_WASTE",
+  "toUnit": "CY",
+  "factor": 1.05,
+  "appliesTo": "concrete",
+  "notes": "Planning allowance only; see waste factors dataset"
+ }
+]

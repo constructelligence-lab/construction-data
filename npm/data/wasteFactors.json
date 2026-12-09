@@ -1,0 +1,194 @@
+[
+ {
+  "material": "Gypsum board",
+  "planningLowPercent": 10,
+  "planningHighPercent": 15,
+  "basis": "boarded area",
+  "drivers": "Cut pattern, layout, damage, level of finish",
+  "notes": "Higher for small rooms and heavy penetrations"
+ },
+ {
+  "material": "Metal studs and track",
+  "planningLowPercent": 5,
+  "planningHighPercent": 10,
+  "basis": "framed area",
+  "drivers": "Opening count, layout, cutting losses",
+  "notes": "Track waste is usually lower than stud waste"
+ },
+ {
+  "material": "Wood framing lumber",
+  "planningLowPercent": 5,
+  "planningHighPercent": 10,
+  "basis": "framed area",
+  "drivers": "Cut patterns, species lengths available, reuse",
+  "notes": "Reusing offcuts lowers the top of the range"
+ },
+ {
+  "material": "Concrete",
+  "planningLowPercent": 3,
+  "planningHighPercent": 8,
+  "basis": "ordered volume",
+  "drivers": "Over-pour, pump losses, washout, returned loads",
+  "notes": "An over-order is not the same as waste; track both"
+ },
+ {
+  "material": "Reinforcing steel",
+  "planningLowPercent": 3,
+  "planningHighPercent": 5,
+  "basis": "installed weight",
+  "drivers": "Cut lengths, laps, chairs, rolling margin",
+  "notes": "Laps belong in the takeoff, not in the waste factor"
+ },
+ {
+  "material": "Masonry block",
+  "planningLowPercent": 5,
+  "planningHighPercent": 10,
+  "basis": "wall face area",
+  "drivers": "Openings, coursing adjustments, breakage",
+  "notes": "Breakage rises with handling and site storage"
+ },
+ {
+  "material": "Brick",
+  "planningLowPercent": 5,
+  "planningHighPercent": 8,
+  "basis": "elevation area",
+  "drivers": "Bond pattern, cuts at openings, breakage",
+  "notes": "Sold by the thousand in many markets"
+ },
+ {
+  "material": "Roof membrane",
+  "planningLowPercent": 5,
+  "planningHighPercent": 10,
+  "basis": "roof area",
+  "drivers": "Perimeter details, penetrations, sheet width",
+  "notes": "Fleece-backed and single-ply differ in offcut reuse"
+ },
+ {
+  "material": "Rigid insulation",
+  "planningLowPercent": 5,
+  "planningHighPercent": 10,
+  "basis": "treated area",
+  "drivers": "Board size, penetrations, taping",
+  "notes": "Cut boards are rarely reusable"
+ },
+ {
+  "material": "Spray polyurethane foam",
+  "planningLowPercent": 5,
+  "planningHighPercent": 10,
+  "basis": "treated area",
+  "drivers": "Substrate profile, thickness tolerance, overspray",
+  "notes": "Yield is expressed in board feet; check the manufacturer data"
+ },
+ {
+  "material": "Batt insulation",
+  "planningLowPercent": 5,
+  "planningHighPercent": 10,
+  "basis": "treated area",
+  "drivers": "Cavity irregularity, compression, offcuts",
+  "notes": "Compression reduces R-value rather than saving material"
+ },
+ {
+  "material": "Ceramic and porcelain tile",
+  "planningLowPercent": 10,
+  "planningHighPercent": 15,
+  "basis": "installed area",
+  "drivers": "Format size, pattern, cuts, level of finish",
+  "notes": "Diagonal or herringbone layouts sit at the top of the range"
+ },
+ {
+  "material": "Resilient flooring",
+  "planningLowPercent": 5,
+  "planningHighPercent": 10,
+  "basis": "installed area",
+  "drivers": "Room geometry, seams, adhesive coverage",
+  "notes": "Sheet goods reuse offcuts better than tile formats"
+ },
+ {
+  "material": "Carpet",
+  "planningLowPercent": 5,
+  "planningHighPercent": 10,
+  "basis": "installed area",
+  "drivers": "Pattern matching, roll width, seam layout",
+  "notes": "Patterned carpet can exceed the range materially"
+ },
+ {
+  "material": "Paint and coatings",
+  "planningLowPercent": 5,
+  "planningHighPercent": 10,
+  "basis": "substrate area",
+  "drivers": "Texture, application method, touch-up",
+  "notes": "Touch-up often consumes more than the application"
+ },
+ {
+  "material": "Sheet metal ductwork",
+  "planningLowPercent": 5,
+  "planningHighPercent": 15,
+  "basis": "sheet metal weight",
+  "drivers": "Nesting efficiency, gauge changes, fittings",
+  "notes": "Fabrication nesting dominates; site waste is small"
+ },
+ {
+  "material": "Pipe and fittings",
+  "planningLowPercent": 3,
+  "planningHighPercent": 8,
+  "basis": "pipe length",
+  "drivers": "Cut lengths, spooling, threading losses",
+  "notes": "Small-diameter work wastes more proportionally"
+ },
+ {
+  "material": "Electrical conduit",
+  "planningLowPercent": 5,
+  "planningHighPercent": 10,
+  "basis": "conduit length",
+  "drivers": "Bends, offsets, terminations",
+  "notes": "Bend losses are avoidable with planning"
+ },
+ {
+  "material": "Wire and cable",
+  "planningLowPercent": 5,
+  "planningHighPercent": 10,
+  "basis": "cable length",
+  "drivers": "Pull lengths, terminations, slack at devices",
+  "notes": "Slack required by specification is not waste"
+ },
+ {
+  "material": "Structural steel",
+  "planningLowPercent": 2,
+  "planningHighPercent": 5,
+  "basis": "fabricated weight",
+  "drivers": "Mill lengths, connections, rolling margin",
+  "notes": "Connection material is often already in the weight"
+ },
+ {
+  "material": "Asphalt concrete",
+  "planningLowPercent": 3,
+  "planningHighPercent": 8,
+  "basis": "placed tonnage",
+  "drivers": "Yield, truck spillage, joints",
+  "notes": "Yield varies with the surface being paved"
+ },
+ {
+  "material": "Aggregate base course",
+  "planningLowPercent": 5,
+  "planningHighPercent": 10,
+  "basis": "placed tonnage",
+  "drivers": "Compaction, subgrade loss, haulage spillage",
+  "notes": "Compaction is a volume change, not a loss"
+ },
+ {
+  "material": "Precast concrete",
+  "planningLowPercent": 1,
+  "planningHighPercent": 3,
+  "basis": "erected units",
+  "drivers": "Handling, cracks, dimensional tolerance",
+  "notes": "Shop-fabricated units have low site waste"
+ },
+ {
+  "material": "Glass and glazing",
+  "planningLowPercent": 2,
+  "planningHighPercent": 5,
+  "basis": "glazed area",
+  "drivers": "Breakage, size tolerance, remakes",
+  "notes": "Breakage rises with handling on site"
+ }
+]

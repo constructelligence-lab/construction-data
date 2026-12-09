@@ -1,0 +1,56 @@
+[
+ {
+  "key": "csiDivisions",
+  "file": "data/classification/csi-divisions.csv",
+  "rows": 34,
+  "description": "CSI division numbers and titles, used as the mapping key for the other datasets."
+ },
+ {
+  "key": "costCodes",
+  "file": "data/cost-codes/starter-cost-code-taxonomy.csv",
+  "rows": 142,
+  "description": "A starter cost code list with its own numbering, mapped to CSI division titles only."
+ },
+ {
+  "key": "glossary",
+  "file": "data/glossary/glossary.csv",
+  "rows": 87,
+  "description": "Construction terms with a plain definition."
+ },
+ {
+  "key": "earthworkVolumeFactors",
+  "file": "data/measures/earthwork-volume-factors.csv",
+  "rows": 7,
+  "description": "Planning swell and shrink ranges by material."
+ },
+ {
+  "key": "unitConversions",
+  "file": "data/measures/unit-conversions.csv",
+  "rows": 47,
+  "description": "Unit conversions. A factor of 0 means the pair is not convertible without more information."
+ },
+ {
+  "key": "wasteFactors",
+  "file": "data/measures/waste-factors.csv",
+  "rows": 24,
+  "description": "Planning waste ranges by material."
+ },
+ {
+  "key": "metricFormulas",
+  "file": "data/metrics/metric-formulas.csv",
+  "rows": 24,
+  "description": "Cost and schedule metrics with their formula, interpretation and caveats."
+ },
+ {
+  "key": "typicalTradeSequence",
+  "file": "data/schedule/typical-trade-sequence.csv",
+  "rows": 30,
+  "description": "The usual order of trades on a building, with predecessors and what drives each duration."
+ },
+ {
+  "key": "payUnits",
+  "file": "data/scope/pay-units.csv",
+  "rows": 46,
+  "description": "How scope items are usually measured for payment."
+ }
+]

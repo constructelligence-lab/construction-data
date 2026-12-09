@@ -1,0 +1,1138 @@
+[
+ {
+  "costCode": "01-010",
+  "description": "Mobilization",
+  "csiDivision": "01",
+  "costType": "Other",
+  "unit": "LS",
+  "notes": "One-time; scales with duration and site constraints"
+ },
+ {
+  "costCode": "01-020",
+  "description": "Temporary facilities",
+  "csiDivision": "01",
+  "costType": "Other",
+  "unit": "LS",
+  "notes": "Offices, toilets, drying rooms; duration-based"
+ },
+ {
+  "costCode": "01-030",
+  "description": "Temporary utilities",
+  "csiDivision": "01",
+  "costType": "Other",
+  "unit": "LS",
+  "notes": "Power, water, data; metered or allowance"
+ },
+ {
+  "costCode": "01-040",
+  "description": "Temporary protection",
+  "csiDivision": "01",
+  "costType": "Other",
+  "unit": "SF",
+  "notes": "Protect finished surfaces and openings"
+ },
+ {
+  "costCode": "01-050",
+  "description": "Site security",
+  "csiDivision": "01",
+  "costType": "Other",
+  "unit": "MO",
+  "notes": "Guards, fencing, cameras, access control"
+ },
+ {
+  "costCode": "01-060",
+  "description": "Project supervision",
+  "csiDivision": "01",
+  "costType": "Labor",
+  "unit": "HR",
+  "notes": "Foreman and superintendent time"
+ },
+ {
+  "costCode": "01-070",
+  "description": "Project management",
+  "csiDivision": "01",
+  "costType": "Other",
+  "unit": "HR",
+  "notes": "PM, engineer, coordinator time"
+ },
+ {
+  "costCode": "01-080",
+  "description": "Safety management and training",
+  "csiDivision": "01",
+  "costType": "Other",
+  "unit": "HR",
+  "notes": "Separate from physical safety items"
+ },
+ {
+  "costCode": "01-090",
+  "description": "Submittals and samples",
+  "csiDivision": "01",
+  "costType": "Other",
+  "unit": "EA",
+  "notes": "Tracking, review cycles, physical samples"
+ },
+ {
+  "costCode": "01-100",
+  "description": "Testing and inspection",
+  "csiDivision": "01",
+  "costType": "Subcontract",
+  "unit": "LS",
+  "notes": "By discipline; frequency drives cost"
+ },
+ {
+  "costCode": "01-110",
+  "description": "Survey and layout",
+  "csiDivision": "01",
+  "costType": "Subcontract",
+  "unit": "LS",
+  "notes": "Building control, benchmarks, as-builts"
+ },
+ {
+  "costCode": "01-120",
+  "description": "Final cleaning",
+  "csiDivision": "01",
+  "costType": "Subcontract",
+  "unit": "SF",
+  "notes": "Floor area basis"
+ },
+ {
+  "costCode": "01-130",
+  "description": "Closeout documentation",
+  "csiDivision": "01",
+  "costType": "Other",
+  "unit": "LS",
+  "notes": "O&M, warranties, attic stock, training"
+ },
+ {
+  "costCode": "02-010",
+  "description": "Selective demolition",
+  "csiDivision": "02",
+  "costType": "Labor",
+  "unit": "SF",
+  "notes": "Floor area; excludes abatement"
+ },
+ {
+  "costCode": "02-020",
+  "description": "Structural demolition",
+  "csiDivision": "02",
+  "costType": "Subcontract",
+  "unit": "CY",
+  "notes": "Volume of demolished structure"
+ },
+ {
+  "costCode": "02-030",
+  "description": "Hazardous material abatement",
+  "csiDivision": "02",
+  "costType": "Subcontract",
+  "unit": "SF",
+  "notes": "Separately contracted and certified"
+ },
+ {
+  "costCode": "02-040",
+  "description": "Concrete saw cutting",
+  "csiDivision": "02",
+  "costType": "Labor",
+  "unit": "LF",
+  "notes": "Thickness drives rate"
+ },
+ {
+  "costCode": "02-050",
+  "description": "Shoring and underpinning",
+  "csiDivision": "02",
+  "costType": "Subcontract",
+  "unit": "LS",
+  "notes": "Engineered scope"
+ },
+ {
+  "costCode": "02-060",
+  "description": "Debris removal",
+  "csiDivision": "02",
+  "costType": "Other",
+  "unit": "CY",
+  "notes": "Disposal is a variable input; track by weight where possible"
+ },
+ {
+  "costCode": "03-010",
+  "description": "Excavation for footings",
+  "csiDivision": "03",
+  "costType": "Equipment",
+  "unit": "CY",
+  "notes": "Bank measure"
+ },
+ {
+  "costCode": "03-020",
+  "description": "Backfill and compact",
+  "csiDivision": "03",
+  "costType": "Equipment",
+  "unit": "CY",
+  "notes": "Compacted volume"
+ },
+ {
+  "costCode": "03-030",
+  "description": "Formwork footings",
+  "csiDivision": "03",
+  "costType": "Labor",
+  "unit": "SF",
+  "notes": "Contact area"
+ },
+ {
+  "costCode": "03-040",
+  "description": "Formwork walls",
+  "csiDivision": "03",
+  "costType": "Labor",
+  "unit": "SF",
+  "notes": "Contact area; includes hardware"
+ },
+ {
+  "costCode": "03-050",
+  "description": "Formwork suspended slabs",
+  "csiDivision": "03",
+  "costType": "Labor",
+  "unit": "SF",
+  "notes": "Contact area; shoring included"
+ },
+ {
+  "costCode": "03-060",
+  "description": "Reinforcing steel supply",
+  "csiDivision": "03",
+  "costType": "Material",
+  "unit": "TON",
+  "notes": "Fabricated and delivered"
+ },
+ {
+  "costCode": "03-070",
+  "description": "Reinforcing steel placing",
+  "csiDivision": "03",
+  "costType": "Labor",
+  "unit": "TON",
+  "notes": "Installed weight"
+ },
+ {
+  "costCode": "03-080",
+  "description": "Concrete footings",
+  "csiDivision": "03",
+  "costType": "Subcontract",
+  "unit": "CY",
+  "notes": "Supply and place; pump separate"
+ },
+ {
+  "costCode": "03-090",
+  "description": "Concrete walls",
+  "csiDivision": "03",
+  "costType": "Subcontract",
+  "unit": "CY",
+  "notes": "Supply and place"
+ },
+ {
+  "costCode": "03-100",
+  "description": "Concrete slab on grade",
+  "csiDivision": "03",
+  "costType": "Subcontract",
+  "unit": "SF",
+  "notes": "Thickness stated in description"
+ },
+ {
+  "costCode": "03-110",
+  "description": "Concrete elevated slabs",
+  "csiDivision": "03",
+  "costType": "Subcontract",
+  "unit": "SF",
+  "notes": "Includes pump and finishing"
+ },
+ {
+  "costCode": "03-120",
+  "description": "Concrete pumping",
+  "csiDivision": "03",
+  "costType": "Equipment",
+  "unit": "HR",
+  "notes": "Cost scales with volume and reach"
+ },
+ {
+  "costCode": "03-130",
+  "description": "Concrete finishing",
+  "csiDivision": "03",
+  "costType": "Labor",
+  "unit": "SF",
+  "notes": "Flatness and finish class drive cost"
+ },
+ {
+  "costCode": "03-140",
+  "description": "Curing and protection",
+  "csiDivision": "03",
+  "costType": "Material",
+  "unit": "SF",
+  "notes": "Method depends on season"
+ },
+ {
+  "costCode": "03-150",
+  "description": "Post-tensioning",
+  "csiDivision": "03",
+  "costType": "Subcontract",
+  "unit": "TON",
+  "notes": "Specialist trade"
+ },
+ {
+  "costCode": "03-160",
+  "description": "Granite and stone curbs",
+  "csiDivision": "03",
+  "costType": "Material",
+  "unit": "LF",
+  "notes": "Site concrete work item"
+ },
+ {
+  "costCode": "04-010",
+  "description": "Masonry block walls",
+  "csiDivision": "04",
+  "costType": "Subcontract",
+  "unit": "SF",
+  "notes": "Wall face area"
+ },
+ {
+  "costCode": "04-020",
+  "description": "Brick veneer",
+  "csiDivision": "04",
+  "costType": "Subcontract",
+  "unit": "SF",
+  "notes": "Elevation area"
+ },
+ {
+  "costCode": "04-030",
+  "description": "Stone veneer",
+  "csiDivision": "04",
+  "costType": "Subcontract",
+  "unit": "SF",
+  "notes": "Elevation area"
+ },
+ {
+  "costCode": "04-040",
+  "description": "Masonry reinforcement and anchors",
+  "csiDivision": "04",
+  "costType": "Material",
+  "unit": "LF",
+  "notes": "Joint reinforcement and ties"
+ },
+ {
+  "costCode": "04-050",
+  "description": "Masonry grouting",
+  "csiDivision": "04",
+  "costType": "Material",
+  "unit": "CY",
+  "notes": "Cells and bond beams"
+ },
+ {
+  "costCode": "04-060",
+  "description": "Masonry cleaning and sealing",
+  "csiDivision": "04",
+  "costType": "Labor",
+  "unit": "SF",
+  "notes": "Elevation area"
+ },
+ {
+  "costCode": "05-010",
+  "description": "Structural steel supply",
+  "csiDivision": "05",
+  "costType": "Material",
+  "unit": "TON",
+  "notes": "Fabricated; mill orders are long-lead"
+ },
+ {
+  "costCode": "05-020",
+  "description": "Structural steel erection",
+  "csiDivision": "05",
+  "costType": "Subcontract",
+  "unit": "TON",
+  "notes": "Erected weight"
+ },
+ {
+  "costCode": "05-030",
+  "description": "Metal decking",
+  "csiDivision": "05",
+  "costType": "Material",
+  "unit": "SF",
+  "notes": "Deck area"
+ },
+ {
+  "costCode": "05-040",
+  "description": "Miscellaneous metals",
+  "csiDivision": "05",
+  "costType": "Subcontract",
+  "unit": "TON",
+  "notes": "Ladders, bollards, embeds, frames"
+ },
+ {
+  "costCode": "05-050",
+  "description": "Metal stairs and railings",
+  "csiDivision": "05",
+  "costType": "Subcontract",
+  "unit": "LF",
+  "notes": "Horizontal and vertical runs separated"
+ },
+ {
+  "costCode": "05-060",
+  "description": "Steel painting and fireproofing",
+  "csiDivision": "05",
+  "costType": "Subcontract",
+  "unit": "SF",
+  "notes": "Surface area; intumescent is specialist"
+ },
+ {
+  "costCode": "06-010",
+  "description": "Rough carpentry",
+  "csiDivision": "06",
+  "costType": "Labor",
+  "unit": "SF",
+  "notes": "Floor or wall area basis per assembly"
+ },
+ {
+  "costCode": "06-020",
+  "description": "Wood framing",
+  "csiDivision": "06",
+  "costType": "Subcontract",
+  "unit": "SF",
+  "notes": "Framed area"
+ },
+ {
+  "costCode": "06-030",
+  "description": "Sheathing",
+  "csiDivision": "06",
+  "costType": "Material",
+  "unit": "SF",
+  "notes": "Sheet area"
+ },
+ {
+  "costCode": "06-040",
+  "description": "Finish carpentry",
+  "csiDivision": "06",
+  "costType": "Subcontract",
+  "unit": "LF",
+  "notes": "Trim, panelling, millwork installation"
+ },
+ {
+  "costCode": "06-050",
+  "description": "Architectural millwork",
+  "csiDivision": "06",
+  "costType": "Subcontract",
+  "unit": "LS",
+  "notes": "Shop-fabricated casework"
+ },
+ {
+  "costCode": "06-060",
+  "description": "Wood decking and cladding",
+  "csiDivision": "06",
+  "costType": "Material",
+  "unit": "SF",
+  "notes": "Exterior; finish included or separate"
+ },
+ {
+  "costCode": "07-010",
+  "description": "Below-grade waterproofing",
+  "csiDivision": "07",
+  "costType": "Subcontract",
+  "unit": "SF",
+  "notes": "Treatment area"
+ },
+ {
+  "costCode": "07-020",
+  "description": "Above-grade air barrier",
+  "csiDivision": "07",
+  "costType": "Subcontract",
+  "unit": "SF",
+  "notes": "Wall area; detailing overlooked in budgets"
+ },
+ {
+  "costCode": "07-030",
+  "description": "Roof insulation",
+  "csiDivision": "07",
+  "costType": "Material",
+  "unit": "SF",
+  "notes": "R-value drives thickness and cost"
+ },
+ {
+  "costCode": "07-040",
+  "description": "Roof membrane",
+  "csiDivision": "07",
+  "costType": "Subcontract",
+  "unit": "SQ",
+  "notes": "One square equals 100 square feet"
+ },
+ {
+  "costCode": "07-050",
+  "description": "Flashing and sheet metal",
+  "csiDivision": "07",
+  "costType": "Material",
+  "unit": "LF",
+  "notes": "Coping, edging, penetrations"
+ },
+ {
+  "costCode": "07-060",
+  "description": "Joint sealants",
+  "csiDivision": "07",
+  "costType": "Material",
+  "unit": "LF",
+  "notes": "Joint length; movement class stated"
+ },
+ {
+  "costCode": "07-070",
+  "description": "Firestopping",
+  "csiDivision": "07",
+  "costType": "Subcontract",
+  "unit": "EA",
+  "notes": "Counted by penetration type"
+ },
+ {
+  "costCode": "07-080",
+  "description": "Spray foam insulation",
+  "csiDivision": "07",
+  "costType": "Subcontract",
+  "unit": "SF",
+  "notes": "Thickness and density stated"
+ },
+ {
+  "costCode": "07-090",
+  "description": "Batt insulation",
+  "csiDivision": "07",
+  "costType": "Material",
+  "unit": "SF",
+  "notes": "R-value stated"
+ },
+ {
+  "costCode": "08-010",
+  "description": "Steel door frames",
+  "csiDivision": "08",
+  "costType": "Material",
+  "unit": "EA",
+  "notes": "Count by type"
+ },
+ {
+  "costCode": "08-020",
+  "description": "Hollow metal doors",
+  "csiDivision": "08",
+  "costType": "Material",
+  "unit": "EA",
+  "notes": "Gauge and hardware prep"
+ },
+ {
+  "costCode": "08-030",
+  "description": "Wood doors",
+  "csiDivision": "08",
+  "costType": "Material",
+  "unit": "EA",
+  "notes": "Interior; fire rating stated"
+ },
+ {
+  "costCode": "08-040",
+  "description": "Door hardware sets",
+  "csiDivision": "08",
+  "costType": "Material",
+  "unit": "EA",
+  "notes": "Per set; keying and cylinders noted"
+ },
+ {
+  "costCode": "08-050",
+  "description": "Glazed aluminium storefront",
+  "csiDivision": "08",
+  "costType": "Subcontract",
+  "unit": "SF",
+  "notes": "Elevation area"
+ },
+ {
+  "costCode": "08-060",
+  "description": "Curtain wall",
+  "csiDivision": "08",
+  "costType": "Subcontract",
+  "unit": "SF",
+  "notes": "Elevation area; engineering included"
+ },
+ {
+  "costCode": "08-070",
+  "description": "Glazing replacement and repair",
+  "csiDivision": "08",
+  "costType": "Labor",
+  "unit": "EA",
+  "notes": "Per unit"
+ },
+ {
+  "costCode": "08-080",
+  "description": "Automatic door operators",
+  "csiDivision": "08",
+  "costType": "Subcontract",
+  "unit": "EA",
+  "notes": "Includes controls and safety sensors"
+ },
+ {
+  "costCode": "09-010",
+  "description": "Metal stud framing",
+  "csiDivision": "09",
+  "costType": "Labor",
+  "unit": "SF",
+  "notes": "Wall face area"
+ },
+ {
+  "costCode": "09-020",
+  "description": "Gypsum board hanging",
+  "csiDivision": "09",
+  "costType": "Labor",
+  "unit": "SF",
+  "notes": "Board area"
+ },
+ {
+  "costCode": "09-030",
+  "description": "Gypsum board finishing",
+  "csiDivision": "09",
+  "costType": "Labor",
+  "unit": "SF",
+  "notes": "Level of finish drives cost materially"
+ },
+ {
+  "costCode": "09-040",
+  "description": "Acoustic ceiling grid",
+  "csiDivision": "09",
+  "costType": "Subcontract",
+  "unit": "SF",
+  "notes": "Ceiling area"
+ },
+ {
+  "costCode": "09-050",
+  "description": "Acoustic ceiling tile",
+  "csiDivision": "09",
+  "costType": "Material",
+  "unit": "SF",
+  "notes": "Ceiling area"
+ },
+ {
+  "costCode": "09-060",
+  "description": "Resilient flooring",
+  "csiDivision": "09",
+  "costType": "Subcontract",
+  "unit": "SF",
+  "notes": "Installed area"
+ },
+ {
+  "costCode": "09-070",
+  "description": "Tile and stone flooring",
+  "csiDivision": "09",
+  "costType": "Subcontract",
+  "unit": "SF",
+  "notes": "Pattern and format drive waste"
+ },
+ {
+  "costCode": "09-080",
+  "description": "Carpet",
+  "csiDivision": "09",
+  "costType": "Subcontract",
+  "unit": "SY",
+  "notes": "Sold by the square yard in many markets"
+ },
+ {
+  "costCode": "09-090",
+  "description": "Painting interior",
+  "csiDivision": "09",
+  "costType": "Subcontract",
+  "unit": "SF",
+  "notes": "Substrate area; coats stated"
+ },
+ {
+  "costCode": "09-100",
+  "description": "Wall protection and corner guards",
+  "csiDivision": "09",
+  "costType": "Material",
+  "unit": "LF",
+  "notes": "Length or count depending on product"
+ },
+ {
+  "costCode": "09-110",
+  "description": "Terrazzo and specialty floors",
+  "csiDivision": "09",
+  "costType": "Subcontract",
+  "unit": "SF",
+  "notes": "Specialist trade; long lead"
+ },
+ {
+  "costCode": "10-010",
+  "description": "Toilet accessories",
+  "csiDivision": "10",
+  "costType": "Material",
+  "unit": "EA",
+  "notes": "Count by type"
+ },
+ {
+  "costCode": "10-020",
+  "description": "Signage and wayfinding",
+  "csiDivision": "10",
+  "costType": "Subcontract",
+  "unit": "EA",
+  "notes": "Count by sign type"
+ },
+ {
+  "costCode": "10-030",
+  "description": "Fire extinguishers and cabinets",
+  "csiDivision": "10",
+  "costType": "Material",
+  "unit": "EA",
+  "notes": "Count with type"
+ },
+ {
+  "costCode": "10-040",
+  "description": "Wall and corner protection",
+  "csiDivision": "10",
+  "costType": "Material",
+  "unit": "LF",
+  "notes": "Same as protective wall items, keep one code"
+ },
+ {
+  "costCode": "10-050",
+  "description": "Operable partitions",
+  "csiDivision": "10",
+  "costType": "Subcontract",
+  "unit": "SF",
+  "notes": "Panel area; track and hardware included"
+ },
+ {
+  "costCode": "10-060",
+  "description": "Lockers and shelving",
+  "csiDivision": "10",
+  "costType": "Subcontract",
+  "unit": "EA",
+  "notes": "Count by unit"
+ },
+ {
+  "costCode": "12-010",
+  "description": "Window treatments",
+  "csiDivision": "12",
+  "costType": "Subcontract",
+  "unit": "SF",
+  "notes": "Covering area"
+ },
+ {
+  "costCode": "12-020",
+  "description": "Furniture and casegoods",
+  "csiDivision": "12",
+  "costType": "Subcontract",
+  "unit": "LS",
+  "notes": "Often owner-supplied, confirm responsibility"
+ },
+ {
+  "costCode": "14-010",
+  "description": "Elevator equipment and installation",
+  "csiDivision": "14",
+  "costType": "Subcontract",
+  "unit": "EA",
+  "notes": "Per car; hoistway and power excluded"
+ },
+ {
+  "costCode": "14-020",
+  "description": "Elevator cab finishes",
+  "csiDivision": "14",
+  "costType": "Subcontract",
+  "unit": "EA",
+  "notes": "Per car; schedule-driven"
+ },
+ {
+  "costCode": "14-030",
+  "description": "Escalators",
+  "csiDivision": "14",
+  "costType": "Subcontract",
+  "unit": "EA",
+  "notes": "Per unit"
+ },
+ {
+  "costCode": "21-010",
+  "description": "Fire sprinkler piping",
+  "csiDivision": "21",
+  "costType": "Subcontract",
+  "unit": "LF",
+  "notes": "Pipe length by diameter"
+ },
+ {
+  "costCode": "21-020",
+  "description": "Sprinkler heads",
+  "csiDivision": "21",
+  "costType": "Material",
+  "unit": "EA",
+  "notes": "Count by type and temperature rating"
+ },
+ {
+  "costCode": "21-030",
+  "description": "Fire pump and standpipe",
+  "csiDivision": "21",
+  "costType": "Subcontract",
+  "unit": "EA",
+  "notes": "Pump, controller, and piping"
+ },
+ {
+  "costCode": "21-040",
+  "description": "Fire suppression special systems",
+  "csiDivision": "21",
+  "costType": "Subcontract",
+  "unit": "LS",
+  "notes": "Kitchen, data room, or other clean agent"
+ },
+ {
+  "costCode": "22-010",
+  "description": "Sanitary drainage",
+  "csiDivision": "22",
+  "costType": "Subcontract",
+  "unit": "LF",
+  "notes": "Pipe length; excavation excluded"
+ },
+ {
+  "costCode": "22-020",
+  "description": "Water distribution",
+  "csiDivision": "22",
+  "costType": "Subcontract",
+  "unit": "LF",
+  "notes": "Pipe length; insulation separate"
+ },
+ {
+  "costCode": "22-030",
+  "description": "Plumbing fixtures",
+  "csiDivision": "22",
+  "costType": "Material",
+  "unit": "EA",
+  "notes": "Count by fixture type"
+ },
+ {
+  "costCode": "22-040",
+  "description": "Plumbing fixture rough-in",
+  "csiDivision": "22",
+  "costType": "Labor",
+  "unit": "EA",
+  "notes": "Per fixture; carrier and venting included"
+ },
+ {
+  "costCode": "22-050",
+  "description": "Domestic water heating",
+  "csiDivision": "22",
+  "costType": "Subcontract",
+  "unit": "EA",
+  "notes": "Type, capacity, and venting"
+ },
+ {
+  "costCode": "22-060",
+  "description": "Gas piping",
+  "csiDivision": "22",
+  "costType": "Subcontract",
+  "unit": "LF",
+  "notes": "Pipe length; pressure testing included"
+ },
+ {
+  "costCode": "23-010",
+  "description": "Ductwork",
+  "csiDivision": "23",
+  "costType": "Subcontract",
+  "unit": "LB",
+  "notes": "Sheet metal weight; insulation separate"
+ },
+ {
+  "costCode": "23-020",
+  "description": "Duct insulation",
+  "csiDivision": "23",
+  "costType": "Subcontract",
+  "unit": "SF",
+  "notes": "Surface area"
+ },
+ {
+  "costCode": "23-030",
+  "description": "Air handling units",
+  "csiDivision": "23",
+  "costType": "Subcontract",
+  "unit": "EA",
+  "notes": "Includes curbs and connections if stated"
+ },
+ {
+  "costCode": "23-040",
+  "description": "Terminal units and diffusers",
+  "csiDivision": "23",
+  "costType": "Material",
+  "unit": "EA",
+  "notes": "Count by type"
+ },
+ {
+  "costCode": "23-050",
+  "description": "Refrigerant piping",
+  "csiDivision": "23",
+  "costType": "Subcontract",
+  "unit": "LF",
+  "notes": "Pipe length by diameter"
+ },
+ {
+  "costCode": "23-060",
+  "description": "HVAC controls and building automation",
+  "csiDivision": "23",
+  "costType": "Subcontract",
+  "unit": "LS",
+  "notes": "Point count drives cost"
+ },
+ {
+  "costCode": "23-070",
+  "description": "Testing adjusting and balancing",
+  "csiDivision": "23",
+  "costType": "Subcontract",
+  "unit": "LS",
+  "notes": "Commissioning level drives scope"
+ },
+ {
+  "costCode": "26-010",
+  "description": "Electrical service and switchgear",
+  "csiDivision": "26",
+  "costType": "Subcontract",
+  "unit": "EA",
+  "notes": "Count by equipment item"
+ },
+ {
+  "costCode": "26-020",
+  "description": "Panelboards",
+  "csiDivision": "26",
+  "costType": "Subcontract",
+  "unit": "EA",
+  "notes": "Count by panel type"
+ },
+ {
+  "costCode": "26-030",
+  "description": "Feeders and conduit",
+  "csiDivision": "26",
+  "costType": "Labor",
+  "unit": "LF",
+  "notes": "Length by size and method"
+ },
+ {
+  "costCode": "26-040",
+  "description": "Branch wiring",
+  "csiDivision": "26",
+  "costType": "Labor",
+  "unit": "EA",
+  "notes": "Per device or per circuit"
+ },
+ {
+  "costCode": "26-050",
+  "description": "Wiring devices",
+  "csiDivision": "26",
+  "costType": "Material",
+  "unit": "EA",
+  "notes": "Count by device type"
+ },
+ {
+  "costCode": "26-060",
+  "description": "Lighting fixtures",
+  "csiDivision": "26",
+  "costType": "Material",
+  "unit": "EA",
+  "notes": "Count by fixture type"
+ },
+ {
+  "costCode": "26-070",
+  "description": "Lighting control systems",
+  "csiDivision": "26",
+  "costType": "Subcontract",
+  "unit": "LS",
+  "notes": "Sensor and panel count drives cost"
+ },
+ {
+  "costCode": "26-080",
+  "description": "Grounding and bonding",
+  "csiDivision": "26",
+  "costType": "Subcontract",
+  "unit": "LS",
+  "notes": "Lump sum where measurement impractical"
+ },
+ {
+  "costCode": "26-090",
+  "description": "Photovoltaic rough-in",
+  "csiDivision": "26",
+  "costType": "Labor",
+  "unit": "LS",
+  "notes": "Conduit and raceways for future panels"
+ },
+ {
+  "costCode": "27-010",
+  "description": "Structured cabling",
+  "csiDivision": "27",
+  "costType": "Subcontract",
+  "unit": "EA",
+  "notes": "Count by outlet"
+ },
+ {
+  "costCode": "27-020",
+  "description": "Communications racks and equipment",
+  "csiDivision": "27",
+  "costType": "Subcontract",
+  "unit": "EA",
+  "notes": "Count by rack"
+ },
+ {
+  "costCode": "28-010",
+  "description": "Fire alarm system",
+  "csiDivision": "28",
+  "costType": "Subcontract",
+  "unit": "EA",
+  "notes": "Count by device; panel separate"
+ },
+ {
+  "costCode": "28-020",
+  "description": "Security and access control",
+  "csiDivision": "28",
+  "costType": "Subcontract",
+  "unit": "EA",
+  "notes": "Count by device"
+ },
+ {
+  "costCode": "28-030",
+  "description": "CCTV and video systems",
+  "csiDivision": "28",
+  "costType": "Subcontract",
+  "unit": "EA",
+  "notes": "Count by camera"
+ },
+ {
+  "costCode": "31-010",
+  "description": "Clearing and grubbing",
+  "csiDivision": "31",
+  "costType": "Equipment",
+  "unit": "ACRE",
+  "notes": "Plan area"
+ },
+ {
+  "costCode": "31-020",
+  "description": "Bulk excavation",
+  "csiDivision": "31",
+  "costType": "Equipment",
+  "unit": "CY",
+  "notes": "Bank measure"
+ },
+ {
+  "costCode": "31-030",
+  "description": "Rock excavation",
+  "csiDivision": "31",
+  "costType": "Equipment",
+  "unit": "CY",
+  "notes": "Bank measure; method stated"
+ },
+ {
+  "costCode": "31-040",
+  "description": "Structural fill and compaction",
+  "csiDivision": "31",
+  "costType": "Subcontract",
+  "unit": "CY",
+  "notes": "Compacted in place"
+ },
+ {
+  "costCode": "31-050",
+  "description": "Erosion and sediment control",
+  "csiDivision": "31",
+  "costType": "Other",
+  "unit": "LS",
+  "notes": "Duration and inspection frequency drive cost"
+ },
+ {
+  "costCode": "31-060",
+  "description": "Dewatering",
+  "csiDivision": "31",
+  "costType": "Other",
+  "unit": "MO",
+  "notes": "Duration-based; permit conditions apply"
+ },
+ {
+  "costCode": "31-070",
+  "description": "Soil treatment and termite control",
+  "csiDivision": "31",
+  "costType": "Subcontract",
+  "unit": "SF",
+  "notes": "Treated area"
+ },
+ {
+  "costCode": "32-010",
+  "description": "Base course and subbase",
+  "csiDivision": "32",
+  "costType": "Subcontract",
+  "unit": "TON",
+  "notes": "Placed tons"
+ },
+ {
+  "costCode": "32-020",
+  "description": "Asphalt paving",
+  "csiDivision": "32",
+  "costType": "Subcontract",
+  "unit": "TON",
+  "notes": "Placed tons; thickness stated"
+ },
+ {
+  "costCode": "32-030",
+  "description": "Concrete paving",
+  "csiDivision": "32",
+  "costType": "Subcontract",
+  "unit": "SY",
+  "notes": "Paved area"
+ },
+ {
+  "costCode": "32-040",
+  "description": "Curbs and gutters",
+  "csiDivision": "32",
+  "costType": "Subcontract",
+  "unit": "LF",
+  "notes": "Length"
+ },
+ {
+  "costCode": "32-050",
+  "description": "Site concrete walks",
+  "csiDivision": "32",
+  "costType": "Subcontract",
+  "unit": "SF",
+  "notes": "Area"
+ },
+ {
+  "costCode": "32-060",
+  "description": "Landscaping and planting",
+  "csiDivision": "32",
+  "costType": "Subcontract",
+  "unit": "LS",
+  "notes": "Allowance or by plant count"
+ },
+ {
+  "costCode": "32-070",
+  "description": "Fencing and gates",
+  "csiDivision": "32",
+  "costType": "Subcontract",
+  "unit": "LF",
+  "notes": "Length by fence type"
+ },
+ {
+  "costCode": "33-010",
+  "description": "Storm drainage",
+  "csiDivision": "33",
+  "costType": "Subcontract",
+  "unit": "LF",
+  "notes": "Pipe length by diameter"
+ },
+ {
+  "costCode": "33-020",
+  "description": "Water mains",
+  "csiDivision": "33",
+  "costType": "Subcontract",
+  "unit": "LF",
+  "notes": "Pipe length; fittings and valves separate"
+ },
+ {
+  "costCode": "33-030",
+  "description": "Sanitary sewer",
+  "csiDivision": "33",
+  "costType": "Subcontract",
+  "unit": "LF",
+  "notes": "Pipe length; manholes counted separately"
+ },
+ {
+  "costCode": "33-040",
+  "description": "Manholes and structures",
+  "csiDivision": "33",
+  "costType": "Subcontract",
+  "unit": "EA",
+  "notes": "Count by depth and type"
+ },
+ {
+  "costCode": "33-050",
+  "description": "Utility trenching",
+  "csiDivision": "33",
+  "costType": "Equipment",
+  "unit": "CY",
+  "notes": "Volume; bedding and backfill included or separate"
+ }
+]

@@ -1,0 +1,242 @@
+[
+ {
+  "step": 1,
+  "trade": "General",
+  "activity": "Mobilisation and temporary facilities",
+  "typicalPredecessor": "Contract award and notice to proceed",
+  "durationDriver": "Size and duration of the project",
+  "commonConstraint": "Site access and utility connection dates"
+ },
+ {
+  "step": 2,
+  "trade": "Survey",
+  "activity": "Control and benchmark establishment",
+  "typicalPredecessor": "Mobilisation",
+  "durationDriver": "Site size and complexity",
+  "commonConstraint": "Approval of the control plan"
+ },
+ {
+  "step": 3,
+  "trade": "Demolition",
+  "activity": "Selective demolition and disposal",
+  "typicalPredecessor": "Survey control",
+  "durationDriver": "Floor area and structure type",
+  "commonConstraint": "Hazardous material survey and abatement clearance"
+ },
+ {
+  "step": 4,
+  "trade": "Sitework",
+  "activity": "Clearing and grubbing",
+  "typicalPredecessor": "Survey control",
+  "durationDriver": "Plan area and vegetation",
+  "commonConstraint": "Erosion control permit conditions"
+ },
+ {
+  "step": 5,
+  "trade": "Sitework",
+  "activity": "Bulk excavation",
+  "typicalPredecessor": "Clearing and grubbing",
+  "durationDriver": "Bank volume and haul distance",
+  "commonConstraint": "Spoil disposal location and haul permits"
+ },
+ {
+  "step": 6,
+  "trade": "Shoring",
+  "activity": "Support of excavation",
+  "typicalPredecessor": "Partial bulk excavation",
+  "durationDriver": "Depth and soil conditions",
+  "commonConstraint": "Engineered design and adjacent property monitoring"
+ },
+ {
+  "step": 7,
+  "trade": "Concrete",
+  "activity": "Footings and pile caps",
+  "typicalPredecessor": "Bulk excavation and dewatering",
+  "durationDriver": "Volume and number of pours",
+  "commonConstraint": "Inspection of subgrade and reinforcement"
+ },
+ {
+  "step": 8,
+  "trade": "Concrete",
+  "activity": "Foundation walls",
+  "typicalPredecessor": "Footings",
+  "durationDriver": "Wall area and forming system",
+  "commonConstraint": "Cure time before backfill"
+ },
+ {
+  "step": 9,
+  "trade": "Waterproofing",
+  "activity": "Below-grade waterproofing",
+  "typicalPredecessor": "Foundation walls",
+  "durationDriver": "Treatment area",
+  "commonConstraint": "Surface preparation and weather window"
+ },
+ {
+  "step": 10,
+  "trade": "Sitework",
+  "activity": "Backfill and compaction",
+  "typicalPredecessor": "Waterproofing",
+  "durationDriver": "Volume and lift thickness",
+  "commonConstraint": "Compaction testing frequency"
+ },
+ {
+  "step": 11,
+  "trade": "Concrete",
+  "activity": "Slab on grade",
+  "typicalPredecessor": "Backfill and underslab services",
+  "durationDriver": "Area and thickness",
+  "commonConstraint": "Cure time and moisture testing before finishes"
+ },
+ {
+  "step": 12,
+  "trade": "Steel",
+  "activity": "Structural steel erection",
+  "typicalPredecessor": "Footings and embed plates",
+  "durationDriver": "Erected tonnage",
+  "commonConstraint": "Mill release and fabrication lead time"
+ },
+ {
+  "step": 13,
+  "trade": "Steel",
+  "activity": "Metal decking",
+  "typicalPredecessor": "Structural steel framing",
+  "durationDriver": "Deck area",
+  "commonConstraint": "Sequencing with concrete pours"
+ },
+ {
+  "step": 14,
+  "trade": "Concrete",
+  "activity": "Elevated slab pours",
+  "typicalPredecessor": "Metal decking and reinforcement",
+  "durationDriver": "Pour size and cure cycle",
+  "commonConstraint": "Formwork and reshoring cycles"
+ },
+ {
+  "step": 15,
+  "trade": "Envelope",
+  "activity": "Exterior framing and sheathing",
+  "typicalPredecessor": "Structural frame complete",
+  "durationDriver": "Framed area",
+  "commonConstraint": "Weather tightness before interior works"
+ },
+ {
+  "step": 16,
+  "trade": "Roofing",
+  "activity": "Roof membrane and flashing",
+  "typicalPredecessor": "Framing and curbs",
+  "durationDriver": "Roof area and penetrations",
+  "commonConstraint": "Crane access and roofing weather window"
+ },
+ {
+  "step": 17,
+  "trade": "Envelope",
+  "activity": "Windows storefront and curtain wall",
+  "typicalPredecessor": "Structural openings complete",
+  "durationDriver": "Elevation area",
+  "commonConstraint": "Fabrication lead time and glazing delivery"
+ },
+ {
+  "step": 18,
+  "trade": "Mechanical",
+  "activity": "Underground and in-slab rough-in",
+  "typicalPredecessor": "Structural frame or slab pour sequence",
+  "durationDriver": "Pipe length and fixture count",
+  "commonConstraint": "Coordination with concrete pour schedule"
+ },
+ {
+  "step": 19,
+  "trade": "Electrical",
+  "activity": "Underground and in-slab rough-in",
+  "typicalPredecessor": "Structural frame sequence",
+  "durationDriver": "Conduit length and panel count",
+  "commonConstraint": "Coordination with concrete pour schedule"
+ },
+ {
+  "step": 20,
+  "trade": "Mechanical",
+  "activity": "Overhead rough-in",
+  "typicalPredecessor": "Envelope weather tight",
+  "durationDriver": "Duct weight and pipe length",
+  "commonConstraint": "Ceiling space coordination and clash resolution"
+ },
+ {
+  "step": 21,
+  "trade": "Electrical",
+  "activity": "Overhead rough-in and cabling",
+  "typicalPredecessor": "Envelope weather tight",
+  "durationDriver": "Cable length and device count",
+  "commonConstraint": "Coordination with mechanical above ceilings"
+ },
+ {
+  "step": 22,
+  "trade": "Fire Protection",
+  "activity": "Sprinkler rough-in",
+  "typicalPredecessor": "Overhead coordination complete",
+  "durationDriver": "Head count and pipe length",
+  "commonConstraint": "Inspection before ceiling closure"
+ },
+ {
+  "step": 23,
+  "trade": "Insulation",
+  "activity": "Thermal and acoustic insulation",
+  "typicalPredecessor": "Rough-in inspections passed",
+  "durationDriver": "Treated area",
+  "commonConstraint": "Coordination with drywall board schedule"
+ },
+ {
+  "step": 24,
+  "trade": "Drywall",
+  "activity": "Gypsum board and finishing",
+  "typicalPredecessor": "Insulation and rough-in",
+  "durationDriver": "Board area and level of finish",
+  "commonConstraint": "Drying time between coats"
+ },
+ {
+  "step": 25,
+  "trade": "Ceilings",
+  "activity": "Suspended ceilings",
+  "typicalPredecessor": "Finishing complete in the zone",
+  "durationDriver": "Ceiling area",
+  "commonConstraint": "Above-ceiling inspection before grid install"
+ },
+ {
+  "step": 26,
+  "trade": "Finishes",
+  "activity": "Flooring and wall finishes",
+  "typicalPredecessor": "Ceilings and painting complete in the zone",
+  "durationDriver": "Installed area",
+  "commonConstraint": "Moisture and temperature conditions on site"
+ },
+ {
+  "step": 27,
+  "trade": "Conveying",
+  "activity": "Elevator installation and commissioning",
+  "typicalPredecessor": "Shaft complete and power available",
+  "durationDriver": "Number of cars",
+  "commonConstraint": "Commissioning lead time and inspection"
+ },
+ {
+  "step": 28,
+  "trade": "Specialties",
+  "activity": "Toilet accessories signage and lockers",
+  "typicalPredecessor": "Finishes complete",
+  "durationDriver": "Door count and sign type",
+  "commonConstraint": "Delivery lead time and fire rating approvals"
+ },
+ {
+  "step": 29,
+  "trade": "Testing",
+  "activity": "Commissioning and integrated systems testing",
+  "typicalPredecessor": "Mechanical and electrical complete",
+  "durationDriver": "System count and complexity",
+  "commonConstraint": "Witnessing by the design team and AHJ"
+ },
+ {
+  "step": 30,
+  "trade": "Closeout",
+  "activity": "Punch list and closeout documentation",
+  "typicalPredecessor": "Substantial completion",
+  "durationDriver": "Punch item count",
+  "commonConstraint": "Owner acceptance and final inspection sign-off"
+ }
+]

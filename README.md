@@ -90,6 +90,10 @@ Corrections with a source beat opinions. If you are changing a number, say where
 applies to. If you are adding a dataset, add it to the README table and to `SOURCES.md` or the validator
 will fail the build.
 
+## Use it from JavaScript or TypeScript
+
+[`@constructelligence/construction-data`](npm) is the same data as typed JSON with a few helpers (`findCostCodes`, `wasteFactor`, `convertUnits`, `defineTerm`). It is built from these CSV files, and CI fails if the two disagree.
+
 ## Licence
 
 Authored reference data and documentation: CC BY 4.0. Fetched public data: as per its source, recorded per

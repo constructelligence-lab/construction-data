@@ -1,0 +1,194 @@
+[
+ {
+  "metric": "Cost Performance Index (CPI)",
+  "formula": "EV / AC",
+  "inputs": "Earned value, actual cost",
+  "unit": "ratio",
+  "interpretation": "Above 1.0 means work cost less than the budget for it",
+  "caveats": "Unreliable before about 15 to 20 percent complete"
+ },
+ {
+  "metric": "Schedule Performance Index (SPI)",
+  "formula": "EV / PV",
+  "inputs": "Earned value, planned value",
+  "unit": "ratio",
+  "interpretation": "Above 1.0 means more work is in place than planned",
+  "caveats": "Cost-weighted, so it is not a measure of the critical path"
+ },
+ {
+  "metric": "Cost Variance (CV)",
+  "formula": "EV - AC",
+  "inputs": "Earned value, actual cost",
+  "unit": "currency",
+  "interpretation": "Positive is favourable",
+  "caveats": "Same early-project caveat as CPI"
+ },
+ {
+  "metric": "Schedule Variance (SV)",
+  "formula": "EV - PV",
+  "inputs": "Earned value, planned value",
+  "unit": "currency",
+  "interpretation": "Positive is ahead of plan",
+  "caveats": "A positive SV with a late critical path is common and misleading"
+ },
+ {
+  "metric": "Estimate At Completion - performance basis",
+  "formula": "BAC / CPI",
+  "inputs": "Budget at completion, CPI",
+  "unit": "currency",
+  "interpretation": "Projects the overrun if the current cost efficiency persists",
+  "caveats": "Assumes the current efficiency continues, which is a judgement"
+ },
+ {
+  "metric": "Estimate At Completion - bottom up",
+  "formula": "AC + ETC",
+  "inputs": "Actual cost, estimate to complete",
+  "unit": "currency",
+  "interpretation": "The most defensible forecast where the cost to complete is maintained",
+  "caveats": "Only as good as the cost to complete behind it"
+ },
+ {
+  "metric": "Estimate At Completion - atypical variance",
+  "formula": "AC + (BAC - EV)",
+  "inputs": "Actual cost, budget at completion, earned value",
+  "unit": "currency",
+  "interpretation": "Projects no repeat of past variance",
+  "caveats": "Rarely true in practice; use for one-off disruption only"
+ },
+ {
+  "metric": "Estimate To Complete (ETC)",
+  "formula": "EAC - AC",
+  "inputs": "Estimate at completion, actual cost",
+  "unit": "currency",
+  "interpretation": "Remaining cost to finish",
+  "caveats": "Define whether commitments are included to avoid double counting"
+ },
+ {
+  "metric": "Variance At Completion (VAC)",
+  "formula": "BAC - EAC",
+  "inputs": "Budget at completion, estimate at completion",
+  "unit": "currency",
+  "interpretation": "Negative means forecast overrun",
+  "caveats": "Restate BAC if the budget was revised without a change order"
+ },
+ {
+  "metric": "To Complete Performance Index (TCPI)",
+  "formula": "(BAC - EV) / (BAC - AC)",
+  "inputs": "BAC, EV, AC",
+  "unit": "ratio",
+  "interpretation": "The efficiency needed to finish on budget; above 1.0 means harder than achieved so far",
+  "caveats": "Above about 1.1 the recovery is usually not credible"
+ },
+ {
+  "metric": "Percent complete - cost basis",
+  "formula": "AC / EAC",
+  "inputs": "Actual cost, estimate at completion",
+  "unit": "percent",
+  "interpretation": "Cost consumed against forecast final cost",
+  "caveats": "Can look flattering when recorded cost lags field progress"
+ },
+ {
+  "metric": "Percent complete - physical",
+  "formula": "installed quantity / total quantity",
+  "inputs": "quantity records",
+  "unit": "percent",
+  "interpretation": "Physical progress by measured quantities",
+  "caveats": "Needs a consistent unit and current quantities to mean anything"
+ },
+ {
+  "metric": "Work in place",
+  "formula": "EV",
+  "inputs": "Earned value",
+  "unit": "currency",
+  "interpretation": "Value of work performed to date under the contract",
+  "caveats": "Commonly disputed with subcontractors; agree the measurement method"
+ },
+ {
+  "metric": "Overbilling / underbilling",
+  "formula": "billings to date - EV",
+  "inputs": "Billings, earned value",
+  "unit": "currency",
+  "interpretation": "Positive is overbilled, negative is underbilled",
+  "caveats": "The core of the work in progress report and a cash-flow signal"
+ },
+ {
+  "metric": "Gross margin at completion",
+  "formula": "(contract value - EAC) / contract value",
+  "inputs": "Contract value, EAC",
+  "unit": "percent",
+  "interpretation": "Forecast margin on the job",
+  "caveats": "Excludes unapproved change orders unless you decide to include them"
+ },
+ {
+  "metric": "Labour productivity index",
+  "formula": "earned hours / actual hours",
+  "inputs": "Budgeted hours to date, actual hours",
+  "unit": "ratio",
+  "interpretation": "Above 1.0 means fewer hours than budgeted for the work installed",
+  "caveats": "Only valid if hours are coded to the same cost codes as the estimate"
+ },
+ {
+  "metric": "Percent of budget consumed",
+  "formula": "AC / BAC",
+  "inputs": "Actual cost, budget at completion",
+  "unit": "percent",
+  "interpretation": "How much of the budget is spent regardless of progress",
+  "caveats": "Read with percent complete; the gap between the two is the warning"
+ },
+ {
+  "metric": "Backlog",
+  "formula": "remaining revenue on awarded unperformed work",
+  "inputs": "contract values and progress",
+  "unit": "currency",
+  "interpretation": "Work under contract that has not yet been performed",
+  "caveats": "Depends on a disciplined definition of 'awarded'"
+ },
+ {
+  "metric": "Days Sales Outstanding (DSO)",
+  "formula": "AR / (revenue / 365)",
+  "inputs": "Accounts receivable, revenue",
+  "unit": "days",
+  "interpretation": "Average collection period",
+  "caveats": "Distorted by retentions and by a few large late payers"
+ },
+ {
+  "metric": "Retention receivable",
+  "formula": "retention percent x billings to date",
+  "inputs": "Retention rate, billings",
+  "unit": "currency",
+  "interpretation": "Cash held back until release milestones",
+  "caveats": "Check the release conditions in the subcontract, not just the rate"
+ },
+ {
+  "metric": "Working capital gap",
+  "formula": "peak month outflows - peak month inflows",
+  "inputs": "Cash forecast by month",
+  "unit": "currency",
+  "interpretation": "The shallowest point in the cash forecast",
+  "caveats": "Driven by billing cycle and pay-when-paid chains, not only by job performance"
+ },
+ {
+  "metric": "Schedule slip against baseline",
+  "formula": "forecast finish - baseline finish",
+  "inputs": "Schedule data",
+  "unit": "days",
+  "interpretation": "Negative is ahead, positive is late",
+  "caveats": "Only meaningful against an unedited baseline"
+ },
+ {
+  "metric": "Float consumed",
+  "formula": "baseline total float - current total float",
+  "inputs": "Schedule data",
+  "unit": "days",
+  "interpretation": "How much contingency the plan has already used up",
+  "caveats": "A leading indicator, and easy to obscure with logic changes"
+ },
+ {
+  "metric": "Cost to complete (remaining uncommitted)",
+  "formula": "EAC - AC - commitments outstanding",
+  "inputs": "EAC, AC, commitments",
+  "unit": "currency",
+  "interpretation": "The portion of the forecast not yet committed or spent",
+  "caveats": "Define consistently with accounting to avoid double counting commitments"
+ }
+]

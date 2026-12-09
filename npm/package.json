@@ -1,0 +1,22 @@
+{
+  "name": "@constructelligence/construction-data",
+  "version": "0.1.0",
+  "description": "General construction reference data as typed JSON: cost codes, waste factors, unit conversions, pay units, trade sequence, glossary, metric formulas. CC BY 4.0.",
+  "license": "(CC-BY-4.0 AND MIT)",
+  "main": "./index.js",
+  "module": "./index.mjs",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": { "types": "./index.d.ts", "import": "./index.mjs", "require": "./index.js" },
+    "./package.json": "./package.json"
+  },
+  "files": ["index.js", "index.mjs", "index.d.ts", "index.data.d.ts", "data", "dataset-list.json", "README.md", "LICENSE", "LICENSE-MIT", "NOTICE.md"],
+  "engines": { "node": ">=18" },
+  "sideEffects": false,
+  "keywords": ["construction", "cost-codes", "estimating", "waste-factors", "unit-conversion", "csi", "aec", "reference-data", "dataset", "glossary"],
+  "homepage": "https://constructelligence.co/open-source-construction-tools/",
+  "repository": { "type": "git", "url": "git+https://github.com/constructelligence-lab/construction-data.git", "directory": "npm" },
+  "bugs": { "url": "https://github.com/constructelligence-lab/construction-data/issues" },
+  "publishConfig": { "access": "public" },
+  "scripts": { "build": "node scripts/build.mjs", "test": "node scripts/build.mjs --check && node --test test/package.test.mjs" }
+}
